@@ -5,3 +5,21 @@ Place point: Shift + left click
 Move point: Left click + mouse drag
 
 Remove point: Shift + right click
+
+**Getting Started:**
+
+1. Download github project
+
+2. Press open Unity project in Unity Hub
+
+3. Press "Create GameObject > 3D Object > Road System"
+
+4. Click "Create Road"
+
+5. Choose materials
+
+6. Place points
+
+7. Change width etc for your segments
+
+8. Press "Generate Road"
