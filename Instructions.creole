@@ -4,17 +4,21 @@
 
 2. Press "Open Unity project in Unity Hub"
 
-3. Press "Create GameObject > 3D Object > Road System"
+3. Add two new layers: Ignore Mouse Ray and Road
 
-4. Click "Create Road"
+4. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
 
-5. Choose materials
+5. Press "Create GameObject > 3D Object > Road System"
 
-6. Place points
+6. Click "Create Road"
 
-7. Change width etc for your segments
+7. Choose materials
 
-8. Press "Generate Road"
+8. Place points
+
+9. Change width etc for your segments
+
+10. Press "Generate Road"
 
 
 **Controls:**
