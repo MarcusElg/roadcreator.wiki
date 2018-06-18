@@ -2,23 +2,19 @@
 
 1. Download github project
 
-2. Press "Open Unity project in Unity Hub"
+2. Open current project or create a new one
 
-3. Add two new layers: Ignore Mouse Ray and Road
+3. Paste in all the downloaded folder (make sure it's unzipped)
 
-4. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
+4. Add three new layers: Ignore Mouse Ray, Road and Intersection Point. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
 
 5. Press "Create GameObject > 3D Object > Road System"
 
 6. Click "Create Road"
 
-7. Choose materials
+7. Place points
 
-8. Place points
-
-9. Change width etc for your segments
-
-10. Press "Generate Road"
+8. Change materials, width etc for your segments. It's recommended to select all your segments so that you don't have to change the values for every segment manually
 
 
 **Controls:**
