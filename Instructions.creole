@@ -1,20 +1,20 @@
 **Getting Started:**
 
-1. Download github project
+1. Download the github project
 
-2. Open current project or create a new one
+2. Open the downloaded file as a unity project (must be unzipped). Alternatively copy the asset folder and paste that into your current project
 
-3. Paste in all the downloaded folder (make sure it's unzipped)
+3. Add three new layers: Ignore Mouse Ray, Road and Intersection Point. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
 
-4. Add three new layers: Ignore Mouse Ray, Road and Intersection Point. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
+4. Press "Create GameObject > 3D Object > Road System"
 
-5. Press "Create GameObject > 3D Object > Road System"
+5. Click "Create Road" button that is displayed in the scene view. Alternatively you can press "Create GameObject > 3D Object > Road"
 
-6. Click "Create Road"
+6. Place points
 
-7. Place points
+7. Change materials, width etc for your segments. It's recommended to select all your segments so that you don't have to change the values for every segment manually
 
-8. Change materials, width etc for your segments. It's recommended to select all your segments so that you don't have to change the values for every segment manually
+8. Finished! Now continue placing roads, intersections and prefabs until you get a result that you are happy with
 
 
 **Controls:**
