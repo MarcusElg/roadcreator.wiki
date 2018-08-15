@@ -10,7 +10,7 @@ There are currently three types of intersections, the square intersection, the d
 
 `[Height]` Height of the intersection.
 
-`[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho.
+`[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
 
 ### Connections
 
@@ -18,9 +18,9 @@ These options are changed per connection. Depending on which intersection you're
 
 `[Connection]` Is the connection enabled. True by default.
 
-`[Connection Height]` Height of the connection.
+`[Connection Height]` Height of the connection. Default is 3.
 
-`[Connection Width]` Width of the connection.
+`[Connection Width]` Width of the connection. Default is 3.
 
 ### Buttons
 
