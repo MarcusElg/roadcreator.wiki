@@ -11,4 +11,4 @@
    - [Road Splitters](https://github.com/MCrafterzz/roadcreator/wiki/Road-Splitters)
    - [Road Systems](https://github.com/MCrafterzz/roadcreator/wiki/Road-Systems)
 
-[Report A Bug/Post A Suggestion](https://github.com/MCrafterzz/roadcreator/issues)
+[Report A Bug/Post A Suggestion](https://github.com/MCrafterzz/roadcreator/issues/new)
