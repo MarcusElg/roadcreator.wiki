@@ -20,7 +20,7 @@ These options are changed per connection. Depending on which intersection you're
 
 `[Connection Height]` Height of the connection. Default is 1.
 
-`[Connection Width]` Width of the connection. Default is 1,5.
+`[Connection Width]` Width of the connection. This is automaticly set when a road is connected. Default is 1,5.
 
 ### Buttons
 
