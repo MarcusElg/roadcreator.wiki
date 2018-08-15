@@ -14,6 +14,9 @@ The customization options the roundabout has to offer.
 
 ## Connections
 
+`[Connection Vertex Index]` Which vertex should the connection be at. Changing this will change where on the circle the connection will be. Default is 0.
+
+`[Connection Width]` Determines the width of the connection. This is automaticly set when a road is connected. Default is 2.
 
 ## Buttons
 
