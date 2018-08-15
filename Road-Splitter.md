@@ -20,5 +20,5 @@ Uses to split a road into two. Can be used on highways for example.
 
 ## Buttons
 
-`[Generate Mesh]` Regenerates the mesh. Doesn't have to be used so ofter as it regenerates automaticly when changes are made.
+`[Generate Mesh]` Regenerates the mesh. Doesn't have to be used often as it regenerates automaticly when changes are made.
 
