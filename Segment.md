@@ -1,3 +1,4 @@
+## Road Segment
 Here nearly all your road options are configured. The only exception is the y-offset and smoothness amount that is configured per [road](https://github.com/MCrafterzz/roadcreator/wiki/Roads) and not per segment.
 
 `[Road Material]` This is the texture of the road. A lot are included like the 3 lane asymetrical road and the 4 lane road. By default it is a 2 lane road if a preset hasen't been used on creation. You can also create your own roads by simply assigning a custom material.
@@ -5,3 +6,13 @@ Here nearly all your road options are configured. The only exception is the y-of
 `[Start Road Width]` The width of the road in the beggining of the segment. Has a default value of 2.
 
 `[End Road Width]` The width of the road in the end of the segment. The width is lerped between the start and end values so if the start width is 1 and the end width is 2 then the width in the middle would be 1,5. Has a default value of 2.
+
+`[Road Flipped]` Should the road texture be flipped on the x-axis? This is useful when using the 3 lane asymetrical road two determine which direction has 2 lanes.
+
+`[Terrain Option]` This determines how the segment should treat terrain. The avaliable options are ignore, adapt and deform. Ignore simply ignores the terrain, use this for bridges. Adapt is the default value makes the road go over the terrain. As the road never will tilt on the x-axis uneven terrain may create gaps. Deform will deform the terrain under if it's a Unity terrain but this isn't yet implemented so at the moment it's the same as ignore.
+
+### Shoulder options
+
+These options are configured per shoulder
+
+`[(Left/Right) Shoulder]` 
