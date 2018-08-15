@@ -1,0 +1,1 @@
+Here nearly all your road options are configured. The only exception is the y-offset and smoothness amount that is configured per [road](https://github.com/MCrafterzz/roadcreator/wiki/Roads) and not per segment.
