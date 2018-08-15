@@ -2,13 +2,13 @@
 
 There are currently three types of intersections, the square intersection, the diamond intersection and the triangle intersection. These have very similar options and are therefore covered on the same page.
 
-`[Center Material]` The texture that the center piece uses. Use one of the included materials or create your own.
+`[Center Material]` The texture that the center piece uses. Use one of the included materials or create your own. This uses the Grid Intersection material by default.
 
-`[Connection Material]` The texture used by the connections.
+`[Connection Material]` The texture used by the connections. This uses the 2 Lane Connection material by default.
 
-`[Width]` Width of the intersection.
+`[Width]` Width of the intersection. 3 is the default.
 
-`[Height]` Height of the intersection.
+`[Height]` Height of the intersection. 3 is the default.
 
 `[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
 
@@ -18,9 +18,9 @@ These options are changed per connection. Depending on which intersection you're
 
 `[Connection]` Is the connection enabled. True by default.
 
-`[Connection Height]` Height of the connection. Default is 3.
+`[Connection Height]` Height of the connection. Default is 1.
 
-`[Connection Width]` Width of the connection. Default is 3.
+`[Connection Width]` Width of the connection. Default is 1,5.
 
 ### Buttons
 
