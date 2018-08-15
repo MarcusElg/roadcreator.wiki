@@ -5,3 +5,15 @@ There are currently three types of intersections, the square intersection, the d
 `[Center Material]` The texture that the center piece uses. Use one of the included materials or create your own.
 
 `[Connection Material]` The texture used by the connections.
+
+`[Width]` Width of the intersection.
+
+`[Height]` Height of the intersection.
+
+`[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho.
+
+### Connections
+
+These options are changed per connection. Depending on which intersection you're editing, the amount and names of the connection will be different.
+
+`[]`
