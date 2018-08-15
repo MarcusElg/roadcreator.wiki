@@ -15,4 +15,10 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 These options are configured per shoulder
 
-`[(Left/Right) Shoulder]` 
+`[(Left/Right) Shoulder]` Should the shoulder be enabled. Having a should is useful if the adapt terrain option is used and the underlaying terrain is uneven. This can cover up the gap created under the road. Road shoulders can also be used to create parking lots alongst the road.
+
+`[Shoulder Material]` Which texture should the shoulder use. A asphalt and parking texture is inclueded but you can easly create you own by assigning your custom material.
+
+`[Shoulder Width]` The width of the shoulder.
+
+`[Shoulder Y Offset]` Should the shoulder go up or down? Give it a low value if you want it to cover up gaps under the road.
