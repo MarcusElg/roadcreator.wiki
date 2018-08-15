@@ -16,4 +16,12 @@ There are currently three types of intersections, the square intersection, the d
 
 These options are changed per connection. Depending on which intersection you're editing, the amount and names of the connection will be different.
 
-`[]`
+`[Connection]` Is the connection enabled. True by default.
+
+`[Connection Height]` Height of the connection.
+
+`[Connection Width]` Width of the connection.
+
+### Buttons
+
+`[Generate Intersection]` Regenerates the intersection mesh. This is done automaticly so this shouldn't be used much.
