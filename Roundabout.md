@@ -1,0 +1,22 @@
+## Roundabout
+
+The customization options the roundabout has to offer.
+
+`[Center Material]` The texture that the center piece uses. Use one of the included materials or create your own. This uses the 2 Lane Roundabout material by default.
+
+`[Connection Material]` The texture used by the connections. This uses the 2 Lane Connection material by default.
+
+`[Diameter]` The diameter (width) of the roundabout. 5 is the default.
+
+`[Width]` Width of the road. 2 is the default.
+
+`[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
+
+## Connections
+
+
+## Buttons
+
+`[Add Connection]` Adds a new connection. See the connections paragrapth for more information.
+
+`[Generate Roundabout]` Regenerates the roundabout mesh. Is done automaticly but can be useful in a few situations.
