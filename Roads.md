@@ -7,6 +7,8 @@ Roads are the whole base of this extension but most variables are changed per [s
 
 `[Segment Preset]` This is the preset that is applied to the first segment when created. The other segments when created will copy all thier options from the last one. Two sidewalk presets are included but you can easly create your own. Customize a road segment and then change that as a new preset. [This is explained on the unity wiki](https://docs.unity3d.com/Manual/Presets.html).
 
+### Buttons
+
 `[Reset Road]` Removes all the roads segments and points.
 
 `[Generate Road]` Regenerates the road mesh. This is done automaticly so this should rarely be useful.
