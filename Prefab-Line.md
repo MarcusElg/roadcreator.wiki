@@ -15,3 +15,21 @@ Depending on what options you select all options won't be showed.
 `[Bend Multiplier]` Should the prefabs be bent more or less than the automaticly calculated value? Default is 1 which is exactly the same as the calculated value.
 
 ### Prefab Options
+
+These options change the result of the prefabs placed
+
+`[Prefab]` Determined which prefab is placed. A few are inclueded but any prefab can be used as long as it has a mesh filter.
+
+`[Prefab Scale]` The scale of the prefab. 1 is the default value.
+
+`[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
+
+`[Rotation Direction]` Determines which direction the prefabs are pointing when placed. Available options are Left, Right, Forward, Backward and Random Y. Left is the default and the only one that's allowed when the bend object option is selected.
+
+`[Offset Prefab Width]` Should the first prefab be placed on the start point or so that the beggining of the mesh is on the start point. Is true by default.
+
+### Buttons
+
+`[Reset]` Removes all points
+
+`[Place Prefabs]` Places the prefabs again. This is done automaticly so this shouldn't be used much.
