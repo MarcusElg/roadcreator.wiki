@@ -1,5 +1,5 @@
 ## Roads
-Roads are the whole base of this extension but most variables are changed per segment. There are still some options tho.
+Roads are the whole base of this extension but most variables are changed per [segment](https://github.com/MCrafterzz/roadcreator/wiki/Segment). There are still some options tho.
 
 `[Y Offset]` Changing this renders the mesh higher or lower. Useful for rendering above terrain instead of texture fighting with it.
 
