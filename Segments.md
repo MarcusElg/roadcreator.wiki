@@ -3,6 +3,8 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 `[Road Material]` This is the texture of the road. A lot are included like the 3 lane asymetrical road and the 4 lane road. By default it is a 2 lane road if a preset hasen't been used on creation. You can also create your own roads by simply assigning a custom material.
 
+`[Road Physic Material]` Which physic material should the road have. A physics material determined physic settings such as friction and bounceness. By default no material is selected so you'll have to create your own if you don't want the default unity settings.
+
 `[Start Road Width]` The width of the road in the beggining of the segment. Has a default value of 2.
 
 `[End Road Width]` The width of the road in the end of the segment. The width is lerped between the start and end values so if the start width is 1 and the end width is 2 then the width in the middle would be 1,5. Has a default value of 2.
@@ -18,6 +20,8 @@ These options are configured per shoulder
 `[(Left/Right) Shoulder]` Should the shoulder be enabled. Having a should is useful if the adapt terrain option is used and the underlaying terrain is uneven. This can cover up the gap created under the road. Road shoulders can also be used to create parking lots alongst the road. Is disabled by default.
 
 `[Shoulder Material]` Which texture should the shoulder use. A asphalt and parking texture is inclueded but you can easly create you own by assigning your custom material. Uses the asphalt texture by default.
+
+`[Shoulder Physic Material]` Which physic material should the shoulder have. A physics material determined physic settings such as friction and bounceness. By default no material is selected so you'll have to create your own if you don't want the default unity settings.
 
 `[Shoulder Width]` The width of the shoulder. Is 1 by default.
 
