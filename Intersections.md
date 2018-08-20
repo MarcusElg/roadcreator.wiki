@@ -4,8 +4,6 @@ There are currently three types of intersections, the square intersection, the d
 
 `[Center Material]` The texture that the center piece uses. Use one of the included materials or create your own. This uses the Grid Intersection material by default.
 
-`[Connection Material]` The texture used by the connections. This uses the 2 Lane Connection material by default.
-
 `[Width]` Width of the intersection. 3 is the default.
 
 `[Height]` Height of the intersection. 3 is the default.
@@ -17,6 +15,8 @@ There are currently three types of intersections, the square intersection, the d
 These options are changed per connection. Depending on which intersection you're editing, the amount and names of the connection will be different.
 
 `[Connection]` Is the connection enabled. True by default.
+
+`[Connection Material]` The texture used by the connection. This uses the 2 Lane Connection material by default.
 
 `[Connection Height]` Height of the connection. Default is 1.
 
