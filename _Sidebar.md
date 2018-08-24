@@ -10,5 +10,6 @@
    - [Roundabouts](https://github.com/MCrafterzz/roadcreator/wiki/Roundabouts)
    - [Road Splitters](https://github.com/MCrafterzz/roadcreator/wiki/Road-Splitters)
    - [Road Systems](https://github.com/MCrafterzz/roadcreator/wiki/Road-Systems)
+   - [Global Settings](https://github.com/MCrafterzz/roadcreator/wiki/Global-Settings)
 
 [Report A Bug/Post A Suggestion](https://github.com/MCrafterzz/roadcreator/issues/new)
