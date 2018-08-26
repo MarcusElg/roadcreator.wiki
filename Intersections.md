@@ -22,6 +22,8 @@ These options are changed per connection. Depending on which intersection you're
 
 `[Connection Width]` Width of the connection. This is automaticly set when a road is connected. Default is 1,5.
 
+`[Connection Resolution]` How detailed should the connection be? The default value of 2 will generate a straight edge of the connection while a higher value will generate a curved edge.
+
 ### Buttons
 
 `[Generate Intersection]` Regenerates the intersection mesh. This is done automaticly so this shouldn't be used much.
