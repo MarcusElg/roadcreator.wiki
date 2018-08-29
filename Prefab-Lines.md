@@ -14,6 +14,8 @@ Depending on what options you select all options won't be showed.
 
 `[Bend Multiplier]` Should the prefabs be bent more or less than the automaticly calculated value? Default is 1 which is exactly the same as the calculated value.
 
+`[Modify Y For Vertices]` The default value of true meens that the placed prefabs will be modified to fit the y-position of the curve.
+
 ### Prefab Options
 
 These options change the result of the prefabs placed
