@@ -14,9 +14,9 @@ Depending on what options you select all options won't be showed.
 
 `[Bend Multiplier]` Should the prefabs be bent more or less than the automaticly calculated value? Default is 1 which is exactly the same as the calculated value.
 
-`[Vertex Y Modification]` Can be none, match terrain and match curve. None meens that the vertices y-positions aren't modified at all. Match terrain modifies the y-position so that it follows the terrain that's under. Match curve makes the height match the curve. Is none by default.
+`[Vertex Y Modification]` Can be none, match terrain or match curve. None meens that the vertices y-positions aren't modified at all. Match terrain modifies the y-position so that it follows the terrain that's under. Match curve makes the height match the curve. Is none by default.
 
-`[Check Terrain Height]` Only shows when vertex y modification is match terrain. Determines how high up terrain should be detected. 0 meens that terrain will be checked for from the bottom of the prefab and downwards which meens that the terrain won't be detected if the prefab is in it. A higher value has the disadvantage of detecting other objects above the mesh. Default value is 1.
+`[Check Terrain Height]` Only shows when vertex y modification is match terrain. Determines how high up terrain should be detected. 0 meens that terrain will be checked for from the bottom of the prefab and downwards which meens that the terrain won't be detected if the prefab is in it. A higher value has the disadvantage of detecting other objects above the mesh. Increase it when you prefab line is on a steep slope. Default value is 1.
 
 ### Prefab Options
 
