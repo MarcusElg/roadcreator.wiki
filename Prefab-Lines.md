@@ -18,10 +18,6 @@ Depending on what options you select all options won't be showed.
 
 `[Check Terrain Height]` Only shows when vertex y modification is match terrain. Determines how high up terrain should be detected. 0 meens that terrain will be checked for from the bottom of the prefab and downwards which meens that the terrain won't be detected if the prefab is in it. A higher value has the disadvantage of detecting other objects above the mesh. Increase it when you prefab line is on a steep slope. Default value is 1.
 
-### Prefab Options
-
-These options change the result of the prefabs placed
-
 `[Prefab]` Determined which prefab is placed. A few are inclueded but any prefab can be used as long as it has a mesh filter.
 
 `[Prefab Scale]` The scale of the prefab. 1 is the default value.
@@ -29,8 +25,6 @@ These options change the result of the prefabs placed
 `[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
 
 `[Rotation Direction]` Determines which direction the prefabs are pointing when placed. Available options are Left, Right, Forward, Backward and Random Y. Left is the default and the only one that's allowed when the bend object option is selected.
-
-`[Offset Prefab Width]` Should the first prefab be placed on the start point or so that the beggining of the mesh is on the start point. Is true by default.
 
 ### Buttons
 
