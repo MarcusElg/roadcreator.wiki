@@ -27,3 +27,5 @@ These options are changed per connection. Depending on which intersection you're
 ### Buttons
 
 `[Generate Intersection]` Regenerates the intersection mesh. This is done automaticly so this shouldn't be used much.
+
+`[Convert To Meshes]` Converts the intersection to a object containing only the meshes. When it has been converted it no longer has the intersection functionality (change height etc) so convert it when finished editing it for increased performance. Can be undone.
