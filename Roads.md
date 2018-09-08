@@ -12,3 +12,5 @@ Roads are the whole base of this extension but most variables are changed per [s
 `[Reset Road]` Removes all the roads segments and points.
 
 `[Generate Road]` Regenerates the road mesh. This is done automaticly so this should rarely be useful.
+
+`[Convert To Meshes]` Converts the road to a object containing only the meshes. When it has been converted it no longer has the road functionality (move points etc) so convert it when finished editing it for increased performance. Can be undone.
