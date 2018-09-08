@@ -28,6 +28,6 @@ These options are configured per shoulder
 `[Shoulder Y Offset]` Should the shoulder go up or down? Give it a low value if you want it to cover up gaps under the road. Default value is 0.
 
 ### Buttons
-`[Detatch Connections]` This will remove the segments connections to intersections. The points will be moved up so that they are easier to grab.
+`[Detatch Connections]` This will remove the segments connections to intersections. The points will be moved away from the intersection so that they easly can be grabbed.
 
 `[Straighten]` Will be make the straight and will keep it so even after moving start and end points. To make it curved again simply move the control point.
