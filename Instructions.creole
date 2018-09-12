@@ -23,4 +23,6 @@ Place point: Shift + left click
 
 Move point: Left click + mouse drag
 
+Move point up and down: Left click + plus key or left click + minus key
+
 Remove point: Shift + right click
