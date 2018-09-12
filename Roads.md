@@ -7,6 +7,8 @@ Roads are the whole base of this extension but most variables are changed per [s
 
 `[Segment Preset]` This is the preset that is applied to the first segment when created. The other segments when created will copy all thier options from the last one. Two sidewalk presets are included but you can easly create your own. Customize a road segment and then change that as a new preset. [This is explained on the unity wiki](https://docs.unity3d.com/Manual/Presets.html).
 
+`[Follow Object]` Assign another road of prefab line to make it follow this road. This control everything like creating, moving and deleting points. The assigned object will no longer be able to this any of these things by it's own as it's only controlled by this road. This is useful when creating bridges for example if you make a prefab line follow the road. To return the control to the assigned object simply change follow object to none. [Video](https://streamable.com/v0yzp)
+
 ### Buttons
 
 `[Reset Road]` Removes all the roads segments and points.
