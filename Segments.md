@@ -11,6 +11,8 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 `[Road Flipped]` Should the road texture be flipped on the x-axis? This is useful when using the 3 lane asymetrical road two determine which direction has 2 lanes. Is false by default.
 
+`[Texture Tiling Y Multiplier]` Multiplies the textures y-tiling value. A higher value makes the texture repeat itself more times and a lower value will make it repeat less times and therefore look more stretched. Default is 1.
+
 `[Terrain Option]` This determines how the segment should treat terrain. The avaliable options are ignore, adapt and deform. Ignore simply ignores the terrain, use this for bridges. Adapt is the default value makes the road go over the terrain. As the road never will tilt on the x-axis uneven terrain may create gaps. Deform will deform the terrain under if it's a Unity terrain but this isn't yet implemented so at the moment it's the same as ignore.
 
 ### Shoulder options
