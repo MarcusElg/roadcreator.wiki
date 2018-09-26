@@ -22,5 +22,5 @@ Uses to split a road into two. Can be used on highways for example.
 
 `[Generate Mesh]` Regenerates the mesh. Doesn't have to be used often as it regenerates automaticly when changes are made.
 
-`[Convert To Meshes]` Converts the road splitter to a object containing only the meshes. When it has been converted it no longer has the road splitter functionality (change height etc) so convert it when finished editing it for increased performance. Can be undone.
+`[Convert To Mesh]` Converts the road splitter to a mesh. When it has been converted it no longer has the road splitter functionality (change height etc) so convert it when finished editing it for increased performance. Can be undone.
 
