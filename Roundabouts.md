@@ -18,6 +18,8 @@ The customization options the roundabout has to offer.
 
 `[Connection Width]` Determines the width of the connection. This is automaticly set when a road is connected. Default is 2.
 
+`[Remove Connection]` Removes the connection.
+
 ## Buttons
 
 `[Add Connection]` Adds a new connection. See the connections paragrapth for more information.
