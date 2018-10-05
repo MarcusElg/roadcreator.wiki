@@ -15,19 +15,11 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 `[Terrain Option]` This determines how the segment should treat terrain. The avaliable options are ignore, adapt and deform. Ignore simply ignores the terrain, use this for bridges. Adapt is the default value makes the road go over the terrain. As the road never will tilt on the x-axis uneven terrain may create gaps. Deform will deform the terrain under if it's a Unity terrain but this isn't yet implemented so at the moment it's the same as ignore.
 
-### Shoulder options
+### Extra Meshes
 
-These options are configured per shoulder
+These options are configured per extra mesh
 
-`[(Left/Right) Shoulder]` Should the shoulder be enabled. Having a should is useful if the adapt terrain option is used and the underlaying terrain is uneven. This can cover up the gap created under the road. Road shoulders can also be used to create parking lots alongst the road. Is disabled by default.
-
-`[Shoulder Material]` Which texture should the shoulder use. A asphalt and parking texture is inclueded but you can easly create you own by assigning your custom material. Uses the asphalt texture by default.
-
-`[Shoulder Physic Material]` Which physic material should the shoulder have. A physics material determined physic settings such as friction and bounceness. By default no material is selected so you'll have to create your own if you don't want the default unity settings.
-
-`[Shoulder Width]` The width of the shoulder. Is 1 by default.
-
-`[Shoulder Y Offset]` Should the shoulder go up or down? Give it a low value if you want it to cover up gaps under the road. Default value is 0.
+`[Remove Extra Mesh]` Removes the extra mesh.
 
 ### Buttons
 `[Detatch Connections]` This will remove the segments connections to intersections. The points will be moved away from the intersection so that they easly can be grabbed.
