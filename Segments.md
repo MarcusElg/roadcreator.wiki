@@ -23,7 +23,7 @@ These options are configured per extra mesh
 
 `[Material]` The material of the extra mesh. The asphalt material is selected by default.
 
-`[Physic Material]` The extra mesh´s physic material. Is none by default
+`[Physic Material]` The extra mesh's physic material. Is none by default
 
 `[X Offset]` Determines how far to the left/right the extra mesh is. Defaults to the roads start width and can not be a negative value.
 
