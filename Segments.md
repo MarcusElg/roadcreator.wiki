@@ -19,6 +19,14 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 These options are configured per extra mesh
 
+`[Left]` Determines if the extra mesh is on the left or right side of the road. Defaults to true.
+
+`[Material]` The material of the extra mesh. The asphalt material is selected by default.
+
+`[Physic Material]` The extra mesh´s physic material. Is none by default
+
+`[X Offset]` Determines how far to the left/right the extra mesh is. Defaults to the roads start width and can not be a negative value.
+
 `[Remove Extra Mesh]` Removes the extra mesh.
 
 ### Buttons
