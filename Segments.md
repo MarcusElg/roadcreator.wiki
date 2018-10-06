@@ -25,8 +25,6 @@ These options are configured per extra mesh
 
 `[Physic Material]` The extra mesh's physic material. Is none by default
 
-`[X Offset]` Determines how far to the left/right the extra mesh is. Defaults to the roads start width and can not be a negative value.
-
 `[Width]` The width of the extra mesh.
 
 `[Y Offset]` How far up should the extra mesh generate? This is added to the roads y offset so that moving the roads keeps the right proportion.
