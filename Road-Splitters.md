@@ -18,7 +18,7 @@ Uses to split a road into two. Can be used on highways for example.
 
 `[Upper Right X Offset]` Changes the x-offset from the center of the upper right connection. Default is 0.75.
 
-## Buttons
+### Buttons
 
 `[Generate Mesh]` Regenerates the mesh. Doesn't have to be used often as it regenerates automaticly when changes are made.
 
