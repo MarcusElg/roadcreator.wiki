@@ -10,7 +10,7 @@ The customization options the roundabout has to offer.
 
 `[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
 
-## Connections
+### Connections
 
 `[Connection Material]` The texture used by the connections. This uses the 2 Lane Connection material by default.
 
@@ -20,7 +20,7 @@ The customization options the roundabout has to offer.
 
 `[Remove Connection]` Removes the connection.
 
-## Buttons
+### Buttons
 
 `[Add Connection]` Adds a new connection. See the connections paragrapth for more information.
 
