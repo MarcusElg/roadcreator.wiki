@@ -29,3 +29,5 @@ The customization options the roundabout has to offer.
 `[Add Connection]` Adds a new connection. See the connections paragrapth for more information.
 
 `[Generate Roundabout]` Regenerates the roundabout mesh. Is done automaticly but can be useful in a few situations.
+
+`[Convert To Mesh]` Converts the roundabout to a mesh object which meens that it no longer can be edited. Inproves performance.
