@@ -1,4 +1,5 @@
 ## Using the creation gui
+![](https://i.imgur.com/gwu8yje.png)
 
 When any road related object is selected this will render in the scene window. This is the only way to create roads, intersections, roundabout, prefab lines and road splitters.
 
