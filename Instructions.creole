@@ -26,3 +26,13 @@ Move point: Left click + mouse drag
 Move point up and down: Left click + plus key or left click + minus key
 
 Remove point: Shift + right click
+
+**Intersections:**
+
+Create intersection: Move/create two end/start points to the same position
+
+Add road to intersection: Move/create start/end point onto intersection mesh
+
+Remove intersection: Move point outside the intersection mesh
+
+Change connection position: Move point outside the intersection mesh while pressing S
