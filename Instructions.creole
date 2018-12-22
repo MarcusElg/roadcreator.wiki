@@ -4,17 +4,17 @@
 
 2. Open the downloaded file as a unity project (must be unzipped). Alternatively copy the asset folder and paste that into your current project
 
-3. Add three new layers: Ignore Mouse Ray, Road and Intersection Point. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
+3. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
 
 4. Press "Create GameObject > 3D Object > Road System"
 
-5. Click "Create Road" button that is displayed in the scene view
+5. Click "Create Road" button that is displayed in the scene view (https://github.com/MCrafterzz/roadcreator/wiki/Using-the-creation-gui)
 
 6. Place points
 
 7. Change materials, width etc for your segments. It's recommended to select all your segments so that you don't have to change the values for every segment manually
 
-8. Now continue generating intersections, placing roads and prefabs until you get a result that you are happy with
+8. Now continue using the tool until you get a result that you are happy with
 
 
 **Controls:**
