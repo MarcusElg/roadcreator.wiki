@@ -8,13 +8,13 @@
 
 4. Press "Create GameObject > 3D Object > Road System"
 
-5. Click "Create Road" button that is displayed in the scene view. Alternatively you can press "Create GameObject > 3D Object > Road"
+5. Click "Create Road" button that is displayed in the scene view
 
 6. Place points
 
 7. Change materials, width etc for your segments. It's recommended to select all your segments so that you don't have to change the values for every segment manually
 
-8. Now continue placing roads, intersections and prefabs until you get a result that you are happy with
+8. Now continue generating intersections, placing roads and prefabs until you get a result that you are happy with
 
 
 **Controls:**
