@@ -2,7 +2,9 @@
 
 Intersections are generated automaticly when connecting two roads end/start points together.
 
-`[Material]` The texture used. Use one of the included materials or create your own. This uses the Grid Intersection material by default.
+`[Base Material]` The base material used. Use one of the included materials or create your own. This uses the Grid Intersection material by default.
+
+`[Overlay Material]` Renders above the other material. Default is null.
 
 `[Physics Material]` The physics material used.
 
