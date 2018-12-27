@@ -20,6 +20,10 @@ Depending on what options you select all options won't be showed.
 
 `[Prefab]` Determined which prefab is placed. A few are inclueded but any prefab can be used as long as it has a mesh filter.
 
+`[Start Prefab]` Is null by default but is used to have a different first prefab than the rest of the prefab line. Useful for guardrails and similar that attach to the ground.
+
+`[End Prefab]` Is null by default but is used to have a different ending prefab than the rest of the prefab line.
+
 `[Prefab Scale]` The scale of the prefab. 1 is the default value.
 
 `[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
