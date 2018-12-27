@@ -1,7 +1,9 @@
 ## Road Segment
 Here nearly all your road options are configured. The only exception is the y-offset and smoothness amount that is configured per [road](https://github.com/MCrafterzz/roadcreator/wiki/Roads) and not per segment.
 
-`[Road Material]` This is the texture of the road. A lot are included like the 3 lane asymetrical road and the 4 lane road. By default it is a 2 lane road if a preset hasen't been used on creation. You can also create your own roads by simply assigning a custom material.
+`[Base Road Material]` This is the base texture of the road. A lot are included like the 3 lane asymetrical road and the 4 lane road. By default it is a 2 lane road if a preset hasen't been used on creation. You can also create your own roads by simply assigning a custom material.
+
+`[Overlay Road Material]` This is the road's second material that is drawn on top of the other one. Is null by default.
 
 `[Road Physic Material]` Which physic material should the road have. A physics material determined physic settings such as friction and bounceness. By default no material is selected so you'll have to create your own if you don't want the default unity settings.
 
