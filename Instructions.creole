@@ -2,7 +2,7 @@
 
 1. Download the github project
 
-2. Open the downloaded file as a unity project (must be unzipped). Alternatively copy the asset folder and paste that into your current project
+2. Unzip it and paste it into your current project (or create a new project)
 
 3. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
 
