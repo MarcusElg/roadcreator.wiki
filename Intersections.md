@@ -10,6 +10,23 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 `[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
 
+### Bridge
+
+`[Generator]` Which bridge generator to use. Currently only none and simple exist. None is default. Simple generator generates a bridge that looks like this:
+![](https://i.imgur.com/q59hHH0.png)
+
+These options are only showed if chosen generator is simple:
+
+`[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover.
+
+`[Y Offset First Step]` Determines how far down the first "step" should be. Default is 0.25.
+
+`[Y Offset Second Step]` Determines how far down the second "step" should be. Default is 0.5.
+
+`[Width Percentage First Step]` Determines how wide the first "step" should be relative to the roads width (extra meshes included). Default is 0.6.
+
+`[Width Percentage Second Step]` Determines how wide the second "step" should be relative to the first step. Default is 0.6.
+
 ### Buttons
 
 `[Generate Intersection]` Regenerates the intersection mesh. This is done automaticly so this shouldn't be used much.
