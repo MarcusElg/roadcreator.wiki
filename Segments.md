@@ -20,10 +20,7 @@ Here nearly all your road options are configured. The only exception is the y-of
 ### Bridge
 
 `[Generator]` Which bridge generator to use. Currently only none and simple exist. None is default. Simple generator generates a bridge that looks like this:
-
-|_   _|
-
-  \_/
+![](https://i.imgur.com/q59hHH0.png)
 
 These options are only showed if chosen generator is simple:
 
