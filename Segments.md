@@ -17,6 +17,20 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 `[Terrain Option]` This determines how the segment should treat terrain. The avaliable options are ignore, adapt and deform. Ignore simply ignores the terrain, use this for bridges. Adapt is the default value makes the road go over the terrain. As the road never will tilt on the x-axis uneven terrain may create gaps. Deform will deform the terrain under if it's a Unity terrain but this isn't yet implemented so at the moment it's the same as ignore.
 
+### Bridge
+
+`[Generator]` Which bridge generator to use. Currently only none and simple exist. None is default. Simple generator generates a bridge that looks like this:
+
+|_   _|
+
+  \_/
+
+These options are only showed if chosen generator is simple:
+
+`[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover.
+
+`[Y Offset First Step]`
+
 ### Extra Meshes
 
 These options are configured per extra mesh
