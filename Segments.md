@@ -34,6 +34,8 @@ These options are only showed if chosen generator is simple:
 
 `[Width Percentage Second Step]` Determines how wide the second "step" should be relative to the first step. Default is 0.6.
 
+`[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
+
 ### Extra Meshes
 
 These options are configured per extra mesh
