@@ -36,6 +36,10 @@ These options are only showed if chosen generator is simple:
 
 `[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
 
+These options are only showed when the simple bridge generator is selected:
+
+### Pillar Placement ###
+
 ### Extra Meshes
 
 These options are configured per extra mesh
