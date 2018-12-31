@@ -40,6 +40,16 @@ These options are only showed when the simple bridge generator is selected:
 
 ### Pillar Placement ###
 
+`[Prefab]` The pillar prefab. Is the oval pillar by default.
+
+`[Gap]` The gap between pillars. Defaults to 5.
+
+`[Placement offset]` The gap between the segments start and the first pillar. Is 5 by default.
+
+`[Extra Height]` How much higher should the pillar be than the distance between the ground and the bottom of the bridge mesh. Increase this to avoid the pillars not connection to the bridge mesh on both sides. A too large value will make the pillar go though the top. 0.2 is the default.
+
+`[XZ Pillar Scale]` The X/Z scale of the pillars. Change this to match the bridge mesh. 1 is the default value.
+
 ### Extra Meshes
 
 These options are configured per extra mesh
