@@ -40,6 +40,10 @@ These options are only showed when the simple bridge generator is selected:
 
 ### Pillar Placement ###
 
+`[Place Pillars]` Determines if pillars should be placed or not. Is true by default.
+
+These options are only shown if place pillars is true:
+
 `[Prefab]` The pillar prefab. Is the oval pillar by default.
 
 `[Gap]` The gap between pillars. Defaults to 5.
