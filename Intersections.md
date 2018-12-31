@@ -29,6 +29,16 @@ These options are only showed if chosen generator is simple:
 
 `[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
 
+`[Place Pillar]` Should a pillar be placed? Default is true
+
+These options are only showed if place pillar is true:
+
+`[Prefab]` The pillar prefab. Is the cylinder prefab by default.
+
+`[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
+
+`[XZ Pillar Scale]` The X/Y scale of the pillar. 1 is default.
+
 ### Buttons
 
 `[Generate Intersection]` Regenerates the intersection mesh. This is done automaticly so this shouldn't be used much.
