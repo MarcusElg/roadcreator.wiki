@@ -9,8 +9,6 @@ Roads are the whole base of this extension but most variables are changed per [s
 
 `[Create Intersections]` Should this road create intersections? Disable this when using roads to create lines and other details. Default value is true.
 
-`[Follow Object]` Assign a prefab line to make it follow this road. This control everything like creating, moving and deleting points. The prefab line will only be controlled by the road meening that you can't create, move or remove points when the prefab line is selected. This option is useful when creating bridges for example. To return the control to the assigned object simply change follow object to none. [Video](https://streamable.com/v0yzp)
-
 ### Buttons
 
 `[Reset Road]` Removes all the roads segments and points.
