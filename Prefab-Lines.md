@@ -2,7 +2,7 @@
 
 Depending on what options you select all options won't be showed.
 
-`[Point Calculation Divisions]` A higher value will place the prefabs with more accurate spacing, at the cost of performance. 10 is the default value and it's not recommended to go below that.
+`[Point Calculation Divisions]` A higher value will place the prefabs with more accurate spacing, at the cost of performance. 100 is the default value and it's not recommended to go below that.
 
 `[Bend Objects]` Should the objects be bent alongst the curve. If true the objects will follow the curve more precisely. It's true by default.
 
