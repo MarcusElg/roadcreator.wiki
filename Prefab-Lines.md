@@ -30,7 +30,7 @@ Depending on what options you select all options won't be showed.
 
 `[Rotation Direction]` Determines which direction the prefabs are pointing when placed. Available options are Left, Right, Forward and Backward. Left is the default and the only one that's allowed when the bend object option is selected.
 
-`[Y Rotation Randomization]` Is only showed when fill gap is 0. Adds a randomization to prefabs rotation. Setting this to 50 for example will make the prefabs rotate between -25 and +25 degrees. Default is 0 which is no random rotation.
+`[Y Rotation Randomization]` Is only showed when fill gap is 0. Adds a randomization to prefabs rotation. Setting this to 50 for example will make the prefabs rotate between -25 and +25 degrees relative to their original position. Default is 0 which is no random rotation.
 
 ### Buttons
 
