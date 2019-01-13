@@ -29,9 +29,9 @@ Remove point: Shift + right click
 
 **Intersections:**
 
-Create intersection: Move/create two end/start points to the same position
+Create intersection: Move two end/start points to the same position
 
-Add road to intersection: Move/create start/end point onto intersection mesh
+Add road to intersection: Move start/end point onto intersection mesh
 
 Remove intersection: Move point outside the intersection mesh
 
