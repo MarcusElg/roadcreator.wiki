@@ -10,6 +10,8 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 `[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
 
+`[Stretch Texture]` Should the texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
+
 ### Bridge
 
 `[Generator]` Which bridge generator to use. Currently only none and simple exist. None is default. Simple generator generates a bridge that looks like this:
