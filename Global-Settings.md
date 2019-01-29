@@ -14,4 +14,6 @@ Here you change settings that affect all your road-related objects in the scene.
 
 `[Amount Of Road Guidelines]` How many road guidelines should there be on each side of a road? Default is 5.
 
+## Colours
+
 `[Debug]` Enable this to see some debug information like the road guideline positions. There's no reason to use this it's only useful when developing. Is disabled by default.
