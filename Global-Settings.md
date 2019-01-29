@@ -20,13 +20,13 @@ Here you change settings that affect all your road-related objects in the scene.
 
 `[Control Point Colour]` The colour of roads and prefab lines control points. Yellow is default.
 
-`[Intersection Colour]` Intersections curve point colour.
+`[Intersection Colour]` Intersections curve point colour. Green is default.
 
-`[Cursor Colour]` The colour of the cursor.
+`[Cursor Colour]` The colour of the cursor. Is blue by default.
 
-`[Road Guidelines Colour]` The colour of roads main guidelines.
+`[Road Guidelines Colour]` The colour of roads main guidelines. Default is a light green.
 
-`[Road Control Guidelines Colour]` The colour of roads control point guidelines.
+`[Road Control Guidelines Colour]` The colour of roads control point guidelines. Default is a dark green.
 
 `[Reset Colours]` Changes colours back to default.
 
