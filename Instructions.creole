@@ -1,8 +1,8 @@
 **Getting Started:**
 
-1. Download the github project
+1. Download the .unitypackage file
 
-2. Unzip it and paste it into your current project (or create a new project)
+2. Open it into your Unity project
 
 3. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
 
