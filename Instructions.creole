@@ -4,17 +4,21 @@
 
 2. Open it into your Unity project
 
-3. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
+3. [[https://github.com/Unity-Technologies/ScriptableRenderPipeline/wiki/Getting-started-with-LWRP|Setup Lightweight Render Pipeline]]
 
-4. Press "Create GameObject > 3D Object > Road System"
+4. Turn of baked lighting if it's on
 
-5. Click "Create Road" button that is displayed in the scene view (https://github.com/MCrafterzz/roadcreator/wiki/Using-the-creation-gui)
+5. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above
 
-6. Place points
+6. Press "Create GameObject > 3D Object > Road System"
 
-7. Change materials, width etc for your segments. It's recommended to select all your segments so that you don't have to change the values for every segment manually
+7. Click "Create Road" button that is displayed in the scene view (https://github.com/MCrafterzz/roadcreator/wiki/Using-the-creation-gui)
 
-8. Now continue using the tool until you get a result that you are happy with
+8. Place points with shift + left click
+
+9. Change materials, width etc for your segments. It's recommended to select all your segments so that you don't have to change the values for every segment manually
+
+10. Continue using the tool until you get a result that you are happy with
 
 
 **Controls:**
