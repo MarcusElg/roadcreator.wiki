@@ -4,7 +4,7 @@
 
 2. Open it into your Unity project
 
-3. [[https://github.com/Unity-Technologies/ScriptableRenderPipeline/wiki/Getting-started-with-LWRP|Setup Lightweight Render Pipeline]]
+3. [Setup Lightweight Render Pipeline](https://github.com/Unity-Technologies/ScriptableRenderPipeline/wiki/Getting-started-with-LWRP)
 
 4. Turn of baked lighting if it's on
 
