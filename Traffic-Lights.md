@@ -25,3 +25,5 @@ All values are in seconds.
 `[Red Time]` Determines how long the light should be red before turning yellow. Defaults to 60.
 
 `[Yellow Before Green Time]` How long should the traffic light be yellow before turning green? Default is 1.
+
+`[Start Colour]` Determines which colour the traffic light should have when the game is started. Can be Green, Yellow Before Red, Red or Yellow Before Green. Default value is Green.
