@@ -8,6 +8,7 @@
    - [Prefab Lines](https://github.com/MCrafterzz/roadcreator/wiki/Prefab-Lines)
    - [Intersections](https://github.com/MCrafterzz/roadcreator/wiki/Intersections)
    - [Road Systems](https://github.com/MCrafterzz/roadcreator/wiki/Road-Systems)
+   - [Traffic Lights](https://github.com/MCrafterzz/roadcreator/wiki/Traffic-Lights)
    - [Global Settings](https://github.com/MCrafterzz/roadcreator/wiki/Global-Settings)
 
 [Report A Bug/Post A Suggestion](https://github.com/MCrafterzz/roadcreator/issues/new)
