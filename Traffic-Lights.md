@@ -1,6 +1,6 @@
 ## Traffic Lights
 
-# Materials
+### Materials
 
 `[Green Active Material]` The material of the green light when activated. Is Green by default.
 
@@ -14,7 +14,7 @@
 
 `[Red Non-active Material]` The material of the red light when deactivated. Default is Red.
 
-# Timing
+### Timing
 
 All values are in seconds.
 
