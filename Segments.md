@@ -62,11 +62,13 @@ These options are configured per extra mesh
 
 `[Material]` The material of the extra mesh. The asphalt material is selected by default.
 
-`[Physic Material]` The extra mesh's physic material. Is none by default
+`[Physic Material]` The extra mesh's physic material. Is none by default.
 
-`[Width]` The width of the extra mesh.
+`[Start Width]` The start width of the extra mesh. All points will loop between these values depending on how near they are to the end point. Defaults to 1.
 
-`[Y Offset]` How far up should the extra mesh generate? This is added to the roads y offset so that moving the roads keeps the right proportion.
+`[End Width]` The end width of the extra mesh. Default value is 1.
+
+`[Y Offset]` How far up should the extra mesh generate? This is added to the roads y offset so that moving the roads keeps the right proportion. 0 is default.
 
 `[Remove Extra Mesh]` Removes the extra mesh.
 
