@@ -54,6 +54,8 @@ These options are only shown if place pillars is true:
 
 `[XZ Pillar Scale]` The X/Z scale of the pillars. Change this to match the bridge mesh. 1 is the default value.
 
+`[Rotation Direction]` Determines which direction the pillars are pointing. Available options are Left, Right, Forward and Backward. Forward is the default one.
+
 ### Extra Meshes
 
 These options are configured per extra mesh
