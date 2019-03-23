@@ -31,6 +31,8 @@ These options are only showed if chosen generator is simple:
 
 `[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
 
+### Pillar Placement
+
 `[Place Pillar]` Should a pillar be placed? Default is true
 
 These options are only showed if place pillar is true:
@@ -40,6 +42,24 @@ These options are only showed if place pillar is true:
 `[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
 
 `[XZ Pillar Scale]` The X/Y scale of the pillar. 1 is default.
+
+### Extra Meshes
+
+These options are configured per extra mesh
+
+`[Index]` Determines where the extra mesh should generate. The default value of 0 will generate it between the first and second connections.
+
+`[Material]` The material of the extra mesh. The asphalt material is selected by default.
+
+`[Physic Material]` The extra mesh's physic material. Is none by default.
+
+`[Start Width]` The start width of the extra mesh. All points will loop between these values depending on how near they are to the end point. Defaults to 1.
+
+`[End Width]` The end width of the extra mesh. Default value is 1.
+
+`[Y Offset]` How far up should the extra mesh generate? This is added to the roads y offset so that moving the roads keeps the right proportion. 0 is default.
+
+`[Remove Extra Mesh]` Removes the extra mesh.
 
 ### Buttons
 
