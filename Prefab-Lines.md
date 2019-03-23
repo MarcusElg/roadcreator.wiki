@@ -6,7 +6,7 @@ Depending on what options you select all options won't be showed.
 
 `[Bend Objects]` Should the objects be bent alongst the curve. If true the objects will follow the curve more precisely. It's true by default.
 
-`[Fil Gap]` Should the gap between the objects be filled in. This will make the prefab line look like one smoothly connected mesh. Is true by default.
+`[Fil Gap]` Should the gap between the objects be filled in. This will make the prefab line look like one smoothly connected mesh. Cannot be used if rotate alongst curve is false. Is true by default.
 
 `[Spacing]` Determines how part apart the prefabs should be placed. This is automaticly calculated when choosing which prefab to place.
 
