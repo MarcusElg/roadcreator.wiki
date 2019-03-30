@@ -63,4 +63,6 @@ These options are configured per extra mesh
 
 ### Buttons
 
+`[Reset Curve Points]` Resets the position of the intersection's curve points.
+
 `[Generate Intersection]` Regenerates the intersection mesh. This is done automaticly so this shouldn't be used much.
