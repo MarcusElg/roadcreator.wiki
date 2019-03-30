@@ -37,5 +37,3 @@ Depending on what options you select all options won't be showed.
 `[Reset]` Removes all points
 
 `[Place Prefabs]` Places the prefabs again. This is done automaticly so this shouldn't be used much.
-
-`[Convert To Mesh]` Converts the prefab line to a mesh object which meens that it no longer can be edited. Improves performance.
