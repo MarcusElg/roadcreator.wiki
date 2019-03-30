@@ -3,8 +3,6 @@ Roads are the whole base of this extension but most variables are changed per [s
 
 `[Y Offset]` Changing this renders the mesh higher or lower. Useful for rendering above terrain instead of texture fighting with it. The default value is 0,02 and is so small that it isn't noticed.
 
-`[Smoothness Amount]` This is how much the start and ends of the road segments should be smoothed. Should the angle between two segments be harch or smooth. Default is 3.
-
 `[Segment Preset]` This is the preset that is applied to the first segment when created. The other segments when created will copy all thier options from the last one. Two sidewalk- and three linepresets are included but you can easly create your own. Customize a road segment and then change that as a new preset. [This is explained on the unity wiki](https://docs.unity3d.com/Manual/Presets.html).
 
 `[Create Intersections]` Should this road create intersections? Disable this when using roads to create lines and other details. Default value is true.
