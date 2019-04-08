@@ -12,7 +12,9 @@ Here you change settings that affect all your road-related objects in the scene.
 
 `[Intersection Points Layer]` The layer index of the Intersection Points layer, only change this if it isn't layer 11. This must be correct or a lot of problems will occur.
 
-`[Amount Of Road Guidelines]` How many road guidelines should there be on each side of a road? Default is 5.
+`[Road Guidelines Length]` How long should the road guidelines be? Default is 5.
+
+`[Road Guidelines Display Distance]` Determines how close the mouse has to be for the guideline to be shown. Default value is 10.
 
 ### Colours
 
