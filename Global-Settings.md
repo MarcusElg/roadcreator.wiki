@@ -35,7 +35,3 @@ Here you change settings that affect all your road-related objects in the scene.
 `[Road Control Guidelines Colour]` The colour of roads control point guidelines. Default is a dark green.
 
 `[Reset Colours]` Changes colours back to default.
-
-.
-
-`[Debug]` Enable this to see some debug information like the road guideline positions. There's no reason to use this it's only useful when developing. Is disabled by default.
