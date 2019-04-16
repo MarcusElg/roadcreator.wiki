@@ -19,10 +19,13 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 ### Bridge
 
-`[Generator]` Which bridge generator to use. Currently only none and simple exist. None is default. Simple generator generates a bridge that looks like this:
+`[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
+
+`[Generate Simple Bridge]` Defaults to false and when true generates a bridge that looks like this:
+
 ![](https://i.imgur.com/q59hHH0.png)
 
-These options are only showed if chosen generator is simple:
+These options are only showed if generate simple bridge is true:
 
 `[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover.
 
@@ -33,8 +36,6 @@ These options are only showed if chosen generator is simple:
 `[Width Percentage First Step]` Determines how wide the first "step" should be relative to the roads width (extra meshes included). Default is 0.6.
 
 `[Width Percentage Second Step]` Determines how wide the second "step" should be relative to the first step. Default is 0.6.
-
-`[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
 
 These options are only showed when the simple bridge generator is selected:
 
