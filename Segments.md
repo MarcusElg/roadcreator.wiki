@@ -75,6 +75,6 @@ These options are configured per extra mesh
 `[Remove Extra Mesh]` Removes the extra mesh.
 
 ### Buttons
-`[Detatch Connections]` This will remove the segments connections to intersections. The points will be moved away from the intersection so that they easly can be grabbed.
+`[Add Extra Mesh]` Adds another extra mesh to the road segment.
 
-`[Straighten]` Will be make the straight and will keep it so even after moving start and end points. To make it curved again simply move the control point.
+`[Detatch Connections]` This will remove the segments connections to intersections. The points will be moved away from the intersection so that they easly can be grabbed.
