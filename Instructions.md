@@ -1,4 +1,4 @@
-**Getting Started:**
+## Getting Started:
 
 1. Download the .unitypackage file.
 
@@ -20,9 +20,9 @@
 
 10. Continue using the tool until you get a result that you are happy with.
 
-*Controls:*
+## Controls:
 
-**Roads And Prefab Lines:**
+### Roads And Prefab Lines:
 
 Place point: Shift + left click.
 
@@ -32,7 +32,7 @@ Move point up and down: Left click + plus key or left click + minus key.
 
 Remove point: Shift + right click.
 
-**Intersections:**
+### Intersections:
 
 Create intersection: Move two end/start points to the same position.
 
