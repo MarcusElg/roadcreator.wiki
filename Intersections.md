@@ -14,7 +14,8 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 ### Bridge
 
-`[Generate Bridge]` If true it will generate a bridge that looks like this:
+`[Generate Bridge]` Is false by default. If true it will generate a bridge that looks like this:
+
 ![](https://i.imgur.com/q59hHH0.png)
 
 These options are only showed if generate bridge is true:
