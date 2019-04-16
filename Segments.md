@@ -37,7 +37,7 @@ These options are only showed if generate simple bridge is true:
 
 `[Width Percentage Second Step]` Determines how wide the second "step" should be relative to the first step. Default is 0.6.
 
-These options are only showed when the simple bridge generator is selected:
+These options are only showed when generate simple bridge or generate custom bridge is set to true:
 
 ### Pillar Placement ###
 
