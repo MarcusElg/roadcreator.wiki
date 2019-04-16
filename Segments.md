@@ -39,6 +39,20 @@ These options are only showed if generate simple bridge is true:
 
 These options are only showed when generate simple bridge or generate custom bridge is set to true:
 
+### Custom Bridge Mesh
+
+`[Generate Custom Bridge]` Determines if a custom bridge should be generated. Is false by default.
+
+These options are only shown if generate custom bridge is true:
+
+`[Bridge Mesh]` The bridge to generate. There are currently two suspension bridge meshes included in the package but you can select your own bridge mesh as well. Is the suspension bridge prefab by default.
+
+`[Sections]` How many sections should the mesh have or if you prefer, how many times should the mesh repeat itself? Default value is 1.
+
+`[Y Scale]` Determines the height of the bridge. Change it depending on how long each section is so that they are proportional. 1 is the default value.
+
+
+
 ### Pillar Placement ###
 
 `[Place Pillars]` Determines if pillars should be placed or not. Is true by default.
