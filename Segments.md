@@ -51,7 +51,7 @@ These options are only shown if generate custom bridge is true:
 
 `[Y Scale]` Determines the height of the bridge. Change it depending on how long each section is so that they are proportional. 1 is the default value.
 
-
+`[X Offset]` Is 0.3 by default which means that it generates 0.3 units inwards towards the road. If 0 it will generate exactly on the edge of the road which often looks strange. This value can also be negative if you want it to generate outside the road mesh for some reason.
 
 ### Pillar Placement ###
 
