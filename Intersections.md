@@ -34,6 +34,8 @@ These options are only showed if generate bridge is true:
 
 ### Pillar Placement
 
+This option is only showed if generate bridge is true:
+
 `[Place Pillar]` Should a pillar be placed? Default is true
 
 These options are only showed if place pillar is true:
