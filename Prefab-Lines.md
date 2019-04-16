@@ -4,7 +4,7 @@ Depending on what options you select all options won't be showed.
 
 `[Point Calculation Divisions]` A higher value will place the prefabs with more accurate spacing, at the cost of performance. 100 is the default value and it's not recommended to go below that.
 
-`[Bend Objects]` Should the objects be bent alongst the curve. If true the objects will follow the curve more precisely. It's true by default.
+`[Bend Objects]` Should the objects be bent alongst the curve. If true the objects will follow the curve more precisely. Cannot be used if rotate alongst curve is false. It's true by default.
 
 `[Fil Gap]` Should the gap between the objects be filled in. This will make the prefab line look like one smoothly connected mesh. Cannot be used if rotate alongst curve is false. Is true by default.
 
@@ -24,7 +24,11 @@ Depending on what options you select all options won't be showed.
 
 `[End Prefab]` Is null by default but is used to have a different ending prefab than the rest of the prefab line.
 
-`[Prefab Scale]` The scale of the prefab. 1 is the default value.
+`[Prefab X Scale]` The x scale of the prefab. 1 is the default value.
+
+`[Prefab Y Scale]` The y scale of the prefab. Defaults to 1.
+
+`[Prefab Z Scale]` The z scale of the prefab. 1 the default.
 
 `[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
 
