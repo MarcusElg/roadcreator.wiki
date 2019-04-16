@@ -14,10 +14,10 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 ### Bridge
 
-`[Generator]` Which bridge generator to use. Currently only none and simple exist. None is default. Simple generator generates a bridge that looks like this:
+`[Generate Bridge]` If true it will generate a bridge that looks like this:
 ![](https://i.imgur.com/q59hHH0.png)
 
-These options are only showed if chosen generator is simple:
+These options are only showed if generate bridge is true:
 
 `[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover.
 
@@ -37,7 +37,7 @@ These options are only showed if chosen generator is simple:
 
 These options are only showed if place pillar is true:
 
-`[Prefab]` The pillar prefab. Is the cylinder prefab by default.
+`[Prefab]` The pillar prefab. Is the cylinder pillar prefab by default.
 
 `[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
 
@@ -62,6 +62,8 @@ These options are configured per extra mesh
 `[Remove Extra Mesh]` Removes the extra mesh.
 
 ### Buttons
+
+`[Add Extra Mesh]` Adds another extra mesh to the intersection.
 
 `[Reset Curve Points]` Resets the position of the intersection's curve points.
 
