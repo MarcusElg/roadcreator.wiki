@@ -41,4 +41,6 @@ Remove intersection: Move point outside the intersection mesh.
 
 Change connection position: Move point outside the intersection mesh while pressing S.
 
-Change sharpness of connection: Click on the intersection and then on one of the green cylinders. Drag the mouse and release. The intersection will now have updated to be more curved instead of a straight line.
+Change sharpness of connection curve: Click on the intersection and then on one of the green cylinders. Drag the mouse and release. The intersection will now have updated to be more curved instead of a straight line.
+
+Move connected road points: Left click + mouse drag
