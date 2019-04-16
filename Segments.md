@@ -23,7 +23,7 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 `[Generate Simple Bridge]` Defaults to false and when true generates a bridge that looks like this:
 
-![](https://i.imgur.com/q59hHH0.png)
+![](https://i.imgur.com/Lfc25Vk.png)
 
 These options are only showed if generate simple bridge is true:
 
