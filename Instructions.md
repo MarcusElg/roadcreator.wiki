@@ -20,8 +20,9 @@
 
 10. Continue using the tool until you get a result that you are happy with.
 
+*Controls:*
 
-**Controls:**
+**Roads And Prefab Lines:**
 
 Place point: Shift + left click.
 
