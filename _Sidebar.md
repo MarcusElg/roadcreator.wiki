@@ -1,6 +1,7 @@
 ## Tutorials:
    - [Getting Started/Controls](https://github.com/MCrafterzz/roadcreator/wiki/Instructions)
    - [Using The Creation Gui](https://github.com/MCrafterzz/roadcreator/wiki/Using-the-creation-gui)
+   - [Using The Tool in SRP](https://github.com/MCrafterzz/roadcreator/wiki/Using-the-tool-in-the-Standard-Render-Pipeline)
 
 ## Customization:
    - [Roads](https://github.com/MCrafterzz/roadcreator/wiki/Roads)
