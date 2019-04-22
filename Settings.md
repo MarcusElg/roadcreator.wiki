@@ -1,6 +1,6 @@
-## Global Settings
+## Settings
 
-Here you change settings that affect all your road-related objects in the scene. This object with automaticly be created when creating a road system.
+The settings that all road-related objects use. You can find it in Project Settings > Road Creator
 
 `[Point Size]` The size of the displayed points for roads, intersections and prefab lines. This is 0,5 by default.
 
