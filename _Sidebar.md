@@ -9,7 +9,6 @@
    - [Intersections](https://github.com/MCrafterzz/roadcreator/wiki/Intersections)
    - [Road Systems](https://github.com/MCrafterzz/roadcreator/wiki/Road-Systems)
    - [Traffic Lights](https://github.com/MCrafterzz/roadcreator/wiki/Traffic-Lights)
-
    - [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings)
 
 [Report A Bug/Post A Suggestion](https://github.com/MCrafterzz/roadcreator/issues/new)
