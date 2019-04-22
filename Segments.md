@@ -87,6 +87,8 @@ These options are configured per extra mesh
 
 `[Y Offset]` How far up should the extra mesh generate? This is added to the roads y offset so that moving the roads keeps the right proportion. 0 is default.
 
+`[Duplicate Extra Mesh]` Duplicates the extra mesh. Useful when you for example want the same mesh on both sides.
+
 `[Remove Extra Mesh]` Removes the extra mesh.
 
 ### Buttons
