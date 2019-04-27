@@ -69,7 +69,9 @@ These options are only shown if place pillars is true:
 
 `[Extra Height]` How much higher should the pillar be than the distance between the ground and the bottom of the bridge mesh. Increase this to avoid the pillars not connection to the bridge mesh on both sides. A too large value will make the pillar go though the top. 0.2 is the default.
 
-`[XZ Pillar Scale]` The X/Z scale of the pillars. Change this to match the bridge mesh. 1 is the default value.
+`[X Pillar Scale]` The X scale of the pillars. Change this to match the bridge mesh. 1 is the default value.
+
+`[Z Pillar Scale]` The Z scale of the pillars. Defaults to 1.
 
 `[Rotation Direction]` Determines which direction the pillars are pointing. Available options are Left, Right, Forward and Backward. Forward is the default one.
 
