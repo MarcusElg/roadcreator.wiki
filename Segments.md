@@ -1,9 +1,9 @@
 ## Road Segment
 Here nearly all your road options are configured. The only exception is the y-offset and smoothness amount that is configured per [road](https://github.com/MCrafterzz/roadcreator/wiki/Roads) and not per segment.
 
-`[Base Road Material]` This is the base texture of the road. A lot are included like the 3 lane asymetrical road and the 4 lane road. By default it is a 2 lane road if a preset hasen't been used on creation. You can also create your own roads by simply assigning a custom material.
+`[Base Road Material]` This is the base texture of the road. A lot are included like the 3 lane asymetrical road and the 4 lane road. The default material is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults), if a preset hasen't been used on creation. You can also create your own roads by simply assigning a custom material.
 
-`[Overlay Road Material]` This is the road's second material that is drawn on top of the other one. Is null by default.
+`[Overlay Road Material]` This is the road's second material that is drawn on top of the other one. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Road Physic Material]` Which physic material should the road have. A physics material determined physic settings such as friction and bounceness. By default no material is selected so you'll have to create your own if you don't want the default unity settings.
 
@@ -27,7 +27,7 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 These options are only showed if generate simple bridge is true:
 
-`[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover.
+`[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Y Offset First Step]` Determines how far down the first "step" should be. Default is 0.25.
 
@@ -45,7 +45,7 @@ These options are only showed when generate simple bridge or generate custom bri
 
 These options are only shown if generate custom bridge is true:
 
-`[Bridge Mesh]` The bridge to generate. There are currently two suspension bridge meshes included in the package but you can select your own bridge mesh as well. Is the suspension bridge prefab by default.
+`[Bridge Mesh]` The bridge to generate. There are currently two suspension bridge meshes included in the package but you can select your own bridge mesh as well. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Sections]` How many sections should the mesh have or if you prefer, how many times should the mesh repeat itself? Default value is 1.
 
@@ -61,7 +61,7 @@ This option is only shown if generate simple bridge or generate custom bridge is
 
 These options are only shown if place pillars is true:
 
-`[Prefab]` The pillar prefab. Is the oval pillar by default.
+`[Prefab]` The pillar prefab. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 This option is only shown if generate custom bridge is true:
 
@@ -87,9 +87,9 @@ These options are configured per extra mesh
 
 `[Left]` Determines if the extra mesh is on the left or right side of the road. Defaults to true.
 
-`[Base Material]` The base material of the extra mesh. The asphalt material is selected by default.
+`[Base Material]` The base material of the extra mesh. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
-`[Overlay Material]` Determines the overlay material of the extra mesh. Defaults to null.
+`[Overlay Material]` Determines the overlay material of the extra mesh. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Physic Material]` The extra mesh's physic material. Is none by default.
 
