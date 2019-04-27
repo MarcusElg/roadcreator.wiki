@@ -10,7 +10,7 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 `[Road Layer]` The layer index of the Road layer, only change this if it isn't layer 10. This must be correct or a lot of problems will occur.
 
-`[Hide non-editable Children]` Is true by default which means that non-editable objects such as prefab lines placed prefabs and road segments meshes are hidden. As they arn't editable they just clutter the hierarchy. Disable this if you want to see all objects. Worth noting that hiding objects is done on creation so modifying this value won't change existing road segments for example.
+`[Hide non-editable Children]` Is true by default which means that non-editable objects such as prefab lines placed prefabs and road segments meshes are hidden. As they arn't editable they just clutter the hierarchy. Disable this if you want to see all objects. Worth noting is that hiding objects is done on creation so modifying this value won't change existing road segments for example.
 
 ### Road Guidelines
 
