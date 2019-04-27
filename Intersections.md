@@ -2,9 +2,9 @@
 
 Intersections are generated automaticly when connecting two roads end/start points together.
 
-`[Base Material]` The base material used. Use one of the included materials or create your own. This uses the Grid Intersection material by default.
+`[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
-`[Overlay Material]` Renders above the other material. Default is null.
+`[Overlay Material]` Renders above the other material. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Physics Material]` The physics material used.
 
@@ -20,7 +20,7 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 These options are only showed if generate bridge is true:
 
-`[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover.
+`[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover. Defaults are controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Y Offset First Step]` Determines how far down the first "step" should be. Default is 0.25.
 
@@ -40,7 +40,7 @@ This option is only showed if generate bridge is true:
 
 These options are only showed if place pillar is true:
 
-`[Prefab]` The pillar prefab. Is the cylinder pillar prefab by default.
+`[Prefab]` The pillar prefab. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
 
@@ -52,9 +52,9 @@ These options are configured per extra mesh
 
 `[Index]` Determines where the extra mesh should generate. The default value of 0 will generate it between the first and second connections.
 
-`[Base Material]` The base material of the extra mesh. The asphalt material is selected by default.
+`[Base Material]` The base material of the extra mesh. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
-`[Overlay Material]` The overlay material of the extra mesh. Defaults to null.
+`[Overlay Material]` The overlay material of the extra mesh. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Physic Material]` The extra mesh's physic material. Is none by default.
 
