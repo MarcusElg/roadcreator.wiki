@@ -55,6 +55,8 @@ These options are only shown if generate custom bridge is true:
 
 ### Pillar Placement ###
 
+This option is only shown if generate simple bridge or generate custom bridge is true:
+
 `[Place Pillars]` Determines if pillars should be placed or not. Is true by default.
 
 These options are only shown if place pillars is true:
