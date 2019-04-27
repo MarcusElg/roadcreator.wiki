@@ -52,7 +52,9 @@ These options are configured per extra mesh
 
 `[Index]` Determines where the extra mesh should generate. The default value of 0 will generate it between the first and second connections.
 
-`[Material]` The material of the extra mesh. The asphalt material is selected by default.
+`[Base Material]` The base material of the extra mesh. The asphalt material is selected by default.
+
+`[Overlay Material]` The overlay material of the extra mesh. Defaults to null.
 
 `[Physic Material]` The extra mesh's physic material. Is none by default.
 
