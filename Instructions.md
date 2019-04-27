@@ -8,7 +8,7 @@
 
 4. Turn of baked global illumination if it's on.
 
-5. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layers in the Global Settings object to match the indexes of the layers created above.
+5. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layer values in Settings to match the indexes of the layers created above.
 
 6. Press "Create GameObject > 3D Object > Road System".
 
