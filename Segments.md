@@ -63,6 +63,12 @@ These options are only shown if place pillars is true:
 
 `[Prefab]` The pillar prefab. Is the oval pillar by default.
 
+This option is only shown if generate custom bridge is true:
+
+`[Adapt Gap To Custom Bridge]` Automatically adapts the gap to the custom bridge mesh so that they always match.
+
+The following two options are only shown if generate custom bridge is false or adapt gap to custom bridge is false:
+
 `[Gap]` The gap between pillars. Defaults to 5.
 
 `[Placement offset]` The gap between the segments start and the first pillar. Is 5 by default.
