@@ -30,6 +30,14 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 `[Default Intersection Overlay Material]` Default intersection overlay material, default is Asphalt Intersection.
 
+`[Default Simple Bridge Materials]` A array of materials used by road segments simple bridge mesh. Is Concrete by default.
+
+`[Default Pillar Prefab]` 
+
+`[Default Custom Bridge Prefab]` Determines what mesh to use by default when road segments generate custom bridge is true. Is Suspension Bridge by default.
+
+``
+
 ### Colours
 
 `[Point Colour]` The colour of roads and prefab lines main points. Default is red.
