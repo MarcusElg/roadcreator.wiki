@@ -20,6 +20,16 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 `[Road Guidelines Snap Distance]` How far away does the mouse have to be to snap to guidelines? Defaults to 1.
 
+### Defaults
+
+`[Default Base Material]` The default base material used by road segments, extra meshes and intersections. Is Asphalt by default.
+
+`[Default Road Overlay Material]` Default road overlay material, defaults to 2L Road.
+
+`[Default Extra Mesh Overlay Material]` The overlay material that extra meshes use by default. Default material is null.
+
+`[Default Intersection Overlay Material]` Default intersection overlay material, default is Asphalt Intersection.
+
 ### Colours
 
 `[Point Colour]` The colour of roads and prefab lines main points. Default is red.
