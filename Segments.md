@@ -81,7 +81,9 @@ These options are configured per extra mesh
 
 `[Left]` Determines if the extra mesh is on the left or right side of the road. Defaults to true.
 
-`[Material]` The material of the extra mesh. The asphalt material is selected by default.
+`[Base Material]` The base material of the extra mesh. The asphalt material is selected by default.
+
+`[Overlay Material]` Determines the overlay material of the extra mesh. Defaults to null.
 
 `[Physic Material]` The extra mesh's physic material. Is none by default.
 
