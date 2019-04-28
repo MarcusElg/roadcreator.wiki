@@ -15,6 +15,8 @@ Here nearly all your road options are configured. The only exception is the y-of
 
 `[Texture Tiling Y Multiplier]` Multiplies the textures y-tiling value. A higher value makes the texture repeat itself more times and a lower value will make it repeat less times and therefore look more stretched. Default is 1.
 
+The following option will only be shown if generate simple bridge and generate custom bridge are false:
+
 `[Terrain Option]` This determines how the segment should treat terrain. The avaliable options are ignore, adapt and deform. Ignore simply ignores the terrain, use this for bridges. Adapt is the default value makes the road go over the terrain. As the road never will tilt on the x-axis uneven terrain may create gaps. Deform will deform the terrain under if it's a Unity terrain but this isn't yet implemented so at the moment it's the same as ignore.
 
 ### Bridge
@@ -45,7 +47,7 @@ These options are only showed when generate simple bridge or generate custom bri
 
 These options are only shown if generate custom bridge is true:
 
-`[Bridge Mesh]` The bridge to generate. There are currently two suspension bridge meshes included in the package but you can select your own bridge mesh as well. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+`[Bridge Mesh]` The bridge to generate. There are currently six bridge meshes included in the package but you can select your own bridge mesh as well. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Sections]` How many sections should the mesh have or if you prefer, how many times should the mesh repeat itself? Default value is 1.
 
