@@ -55,6 +55,8 @@ These options are only shown if generate custom bridge is true:
 
 `[X Offset]` Is 0.3 by default which means that it generates 0.3 units inwards towards the road. If 0 it will generate exactly on the edge of the road which often looks strange. This value can also be negative if you want it to generate outside the road mesh for some reason.
 
+`[Adapt Bridge To Terrain]` Is false by default. When true the lowest vertices of the bridge mesh are moved to ground level. Enable this when using for example the simple arch bridge as it otherwise floats in mid-air.
+
 ### Pillar Placement ###
 
 This option is only shown if generate simple bridge or generate custom bridge is true:
