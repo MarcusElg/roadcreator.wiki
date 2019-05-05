@@ -67,7 +67,7 @@ These options are only shown if place pillars is true:
 
 This option is only shown if generate custom bridge is true:
 
-`[Adapt Gap To Custom Bridge]` Automatically adapts the gap to the custom bridge mesh so that they always match.
+`[Adapt To Custom Bridge]` Automatically adapts the gap to the custom bridge mesh so that they always match. It also scales the mesh in the x-axis. Default is false.
 
 The following two options are only shown if generate custom bridge is false or adapt gap to custom bridge is false:
 
@@ -77,7 +77,13 @@ The following two options are only shown if generate custom bridge is false or a
 
 `[Extra Height]` How much higher should the pillar be than the distance between the ground and the bottom of the bridge mesh. Increase this to avoid the pillars not connection to the bridge mesh on both sides. A too large value will make the pillar go though the top. 0.2 is the default.
 
+This following option is only showed if adapt to custom bridge is false:
+
 `[X Pillar Scale]` The X scale of the pillars. Change this to match the bridge mesh. 1 is the default value.
+
+This following option is only showed if adapt to custom bridge is true:
+
+`[X Pillar Scale Multiplier]` Determines what the x scale of the pillars should be multiplied with. Change this to match the bridge mesh as the automatic x-scaling system isn't optimal for all pillars, for example the suspension bridge pillar. Defaults to 1.
 
 `[Z Pillar Scale]` The Z scale of the pillars. Defaults to 1.
 
