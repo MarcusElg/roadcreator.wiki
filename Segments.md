@@ -47,7 +47,7 @@ These options are only showed when generate simple bridge or generate custom bri
 
 These options are only shown if generate custom bridge is true:
 
-`[Bridge Mesh]` The bridge to generate. There are currently six bridge meshes included in the package but you can select your own bridge mesh as well. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+`[Bridge Mesh]` The bridge to generate. There are currently 12 bridge meshes included in the package but you can select your own bridge mesh as well. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Sections]` How many sections should the mesh have or if you prefer, how many times should the mesh repeat itself? Default value is 1.
 
