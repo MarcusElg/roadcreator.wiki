@@ -18,11 +18,15 @@ Depending on what options you select all options won't be showed.
 
 `[Check Terrain Height]` Only shows when vertex y modification is match terrain. Determines how high up terrain should be detected. 0 meens that terrain will be checked for from the bottom of the prefab and downwards which meens that the terrain won't be detected if the prefab is in it. A higher value has the disadvantage of detecting other objects above the mesh. Increase it when you prefab line is on a steep slope. Default value is 1.
 
+### Prefabs
+
 `[Prefab]` Determined which prefab is placed. A few are included but any prefab can be used as long as it has a mesh filter. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[Start Prefab]` Is used to have a different first prefab than the rest of the prefab line. Useful for guardrails and similar that attach to the ground. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 `[End Prefab]` Is used to have a different ending prefab than the rest of the prefab line. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+### Scaling
 
 `[Prefab X Scale]` The x scale of the prefab. 1 is the default value.
 
