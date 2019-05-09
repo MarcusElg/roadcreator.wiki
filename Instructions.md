@@ -24,13 +24,15 @@
 
 ### Roads And Prefab Lines:
 
-Place point: Shift + left click.
+Place point: Left click + shift.
 
 Move point: Left click + mouse drag.
 
 Move point up and down: Left click + plus key or left click + minus key.
 
-Remove point: Shift + right click.
+Split segment: Left click + A
+
+Remove point: Right click + shift.
 
 ### Intersections:
 
