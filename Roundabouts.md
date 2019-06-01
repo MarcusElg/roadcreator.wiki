@@ -2,16 +2,23 @@
 
 Roundabouts are generated procedurally similarly to intersections. For documentation regarding Intersections click [this](https://github.com/MCrafterzz/roadcreator/wiki/Intersections).
 
-
-`[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
-
-`[Overlay Material]` Renders above the other material. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+### Roundabouts
 
 `[Physics Material]` The physics material used.
 
 `[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
 
 `[Stretch Texture]` Should the texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
+
+### Materials
+
+`[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Overlay Material]` Renders above the other material. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Connection Base Material]` The base material used for the road connection parts. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Connection Overlay Material]` Renders above the base connection material. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
 ### Extra Meshes
 
