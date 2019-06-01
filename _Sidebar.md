@@ -8,6 +8,7 @@
    - [Road Segments](https://github.com/MCrafterzz/roadcreator/wiki/Segments)
    - [Prefab Lines](https://github.com/MCrafterzz/roadcreator/wiki/Prefab-Lines)
    - [Intersections](https://github.com/MCrafterzz/roadcreator/wiki/Intersections)
+   - [Roundabouts](https://github.com/MCrafterzz/roadcreator/wiki/Roundabout)
    - [Road Systems](https://github.com/MCrafterzz/roadcreator/wiki/Road-Systems)
    - [Traffic Lights](https://github.com/MCrafterzz/roadcreator/wiki/Traffic-Lights)
    - [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings)
