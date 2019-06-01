@@ -1,1 +1,1 @@
-For documentation regarding Intersections click [this](https://github.com/MCrafterzz/roadcreator/wiki/Intersection).
+For documentation regarding Intersections click [this](https://github.com/MCrafterzz/roadcreator/wiki/Intersections).
