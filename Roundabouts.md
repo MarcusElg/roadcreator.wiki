@@ -4,7 +4,7 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 ### Roundabouts
 
-`[Roundabout Radius]` The roundabout radius which defaults to 5. When a road is connected, the max value is determined by the current radius. When no roads are connected the max is resetted to 100. This is to prevent the roundabout going through the roads causing strange results.
+`[Roundabout Radius]` The roundabout radius which defaults to 5. When a road is connected, the max value is determined by the current radius. When all roads are deconnected the max is resetted to 100. This is to prevent the roundabout going through the roads causing strange results.
 
 `[Roundabout Width]` Default value is 2. Changes how wide the roundabout mesh is. Widths are the same as roads, so a 2 wide roundabout is as wide as a 2 wide road.
 
