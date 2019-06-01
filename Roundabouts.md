@@ -17,7 +17,7 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 These options are configured per extra mesh
 
-`[Index]` Determines where the extra mesh should generate. The default value of 0 will generate it between the first and second connections.
+`[Index]` Determines where the extra mesh should generate. The default value of 0 will generate it in the center of the roundabout. 1 will generate between road connection one and two. 2 will generate on the left side of the first connection. 3 will generate on the right side. The indexes then continue with those three positions for each connection.
 
 `[Base Material]` The base material of the extra mesh. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
@@ -25,9 +25,15 @@ These options are configured per extra mesh
 
 `[Physic Material]` The extra mesh's physic material. Is none by default.
 
+The following two options are only shown if index is set to 0:
+
 `[Start Width]` The start width of the extra mesh. All points will loop between these values depending on how near they are to the end point. Defaults to 1.
 
 `[End Width]` The end width of the extra mesh. Default value is 1.
+
+The following option is only shown if index isn't 0:
+
+`[Width]` The width of the extra mesh. Default value is 1.
 
 `[Y Offset]` How far up should the extra mesh generate? This is added to the roads y offset so that moving the roads keeps the right proportion. 0 is default.
 
