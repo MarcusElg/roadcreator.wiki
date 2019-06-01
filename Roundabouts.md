@@ -1,3 +1,44 @@
 ## Roundabouts
 
 Roundabouts are generated procedurally similarly to intersections. For documentation regarding Intersections click [this](https://github.com/MCrafterzz/roadcreator/wiki/Intersections).
+
+
+`[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Overlay Material]` Renders above the other material. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Physics Material]` The physics material used.
+
+`[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
+
+`[Stretch Texture]` Should the texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
+
+### Extra Meshes
+
+These options are configured per extra mesh
+
+`[Index]` Determines where the extra mesh should generate. The default value of 0 will generate it between the first and second connections.
+
+`[Base Material]` The base material of the extra mesh. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Overlay Material]` The overlay material of the extra mesh. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Physic Material]` The extra mesh's physic material. Is none by default.
+
+`[Start Width]` The start width of the extra mesh. All points will loop between these values depending on how near they are to the end point. Defaults to 1.
+
+`[End Width]` The end width of the extra mesh. Default value is 1.
+
+`[Y Offset]` How far up should the extra mesh generate? This is added to the roads y offset so that moving the roads keeps the right proportion. 0 is default.
+
+`[Duplicate Extra Mesh]` Duplicates the extra mesh. Useful when you for example want the same mesh on all connections.
+
+`[Remove Extra Mesh]` Removes the extra mesh.
+
+### Buttons
+
+`[Add Extra Mesh]` Adds another extra mesh to the intersection.
+
+`[Reset Curve Points]` Resets the position of the intersection's curve points.
+
+`[Generate Intersection]` Regenerates the intersection mesh. This is done automaticly so this shouldn't be used much.
