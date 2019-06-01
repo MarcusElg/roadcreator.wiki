@@ -14,6 +14,8 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 `[Stretch Connection Texture]` Should the connection texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
 
+`[Texture Tiling Y Multiplier]` Default value is one. What should the y repeations be multiplied with? If the value is set to 2 for example the texture will repeat twice as many times. Also affects extra meshes.
+
 ### Materials
 
 `[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
