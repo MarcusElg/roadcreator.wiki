@@ -4,11 +4,13 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 ### Roundabouts
 
+`[Roundabout Radius]` The roundabout radius which defaults to 5. When a road is connected, the max value is determined by the current radius. When no roads are connected the max is resetted to 100. This is to prevent the roundabout going through the roads causing strange results.
+
 `[Physics Material]` The physics material used.
 
 `[Y Offset]` Increase this value to make the intersection generate heigher up. This can be used to hide uneven terrain under the intersection. It will create a gap under tho. 0,02 is the default value.
 
-`[Stretch Texture]` Should the texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
+`[Stretch Connection Texture]` Should the connection texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
 
 ### Materials
 
