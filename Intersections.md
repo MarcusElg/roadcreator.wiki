@@ -1,6 +1,6 @@
 ## Intersections
 
-Intersections are generated automaticly when connecting two roads end/start points together. For roundabout documentation see [this](https://github.com/MCrafterzz/roadcreator/wiki/Roundabout).
+Intersections are generated automaticly when connecting two roads end/start points together. For roundabout documentation see [this](https://github.com/MCrafterzz/roadcreator/wiki/Roundabouts).
 
 `[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
