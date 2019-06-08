@@ -58,11 +58,13 @@ These options are only showed if place pillars is true:
 
 `[Pillar Gap]` The gap between pillars. Defaults to 5.
 
-`[Placement offset]` The gap between the segments start and the first pillar. Is 5 by default.
+`[Pillar Placement Offset]` The gap between the segments start and the first pillar. Is 5 by default.
 
-`[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
+`[X Pillar Scale]` The X scale of the pillar. 1 is default.
 
-`[XZ Pillar Scale]` The X/Y scale of the pillar. 1 is default.
+`[Z Pillar Scale]` The Z scale of the pillar. Defaults to 1.
+
+`[Pillar Rotation Direction]` Determines what direction the pillar is rotated toward. Default is forward, for example, left is towards the roundabout center.
 
 ### Extra Meshes
 
