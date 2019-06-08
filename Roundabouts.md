@@ -26,6 +26,40 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 `[Connection Overlay Material]` Renders above the base connection material. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
+### Bridge
+
+`[Generate Bridge]` Is false by default. If true it will generate a bridge that looks like this:
+
+![](https://i.imgur.com/tDlOPIi.png)
+
+These options are only showed if generate bridge is true:
+
+`[Bridge Materials]` This is a list of materials used for the bridge. The materials overlay eachover. Defaults are controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Y Offset First Step]` Determines how far down the first "step" should be. Default is 0.25.
+
+`[Y Offset Second Step]` Determines how far down the second "step" should be. Default is 0.5.
+
+`[Width Percentage First Step]` Determines how wide the first "step" should be relative to the roads width (extra meshes included). Default is 0.6.
+
+`[Width Percentage Second Step]` Determines how wide the second "step" should be relative to the first step. Default is 0.6.
+
+`[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
+
+### Pillar Placement
+
+This option is only showed if generate bridge is true:
+
+`[Place Pillar]` Should a pillar be placed? Default is true
+
+These options are only showed if place pillar is true:
+
+`[Prefab]` The pillar prefab. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
+
+`[XZ Pillar Scale]` The X/Y scale of the pillar. 1 is default.
+
 ### Extra Meshes
 
 These options are configured per extra mesh
