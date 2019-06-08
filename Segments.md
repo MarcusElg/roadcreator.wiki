@@ -75,7 +75,7 @@ The following two options are only shown if generate custom bridge is false or a
 
 `[Gap]` The gap between pillars. Defaults to 5.
 
-`[Placement offset]` The gap between the segments start and the first pillar. Is 5 by default.
+`[Placement Offset]` The gap between the segments start and the first pillar. Is 5 by default.
 
 `[Extra Height]` How much higher should the pillar be than the distance between the ground and the bottom of the bridge mesh. Increase this to avoid the pillars not connection to the bridge mesh on both sides. A too large value will make the pillar go though the top. 0.2 is the default.
 
