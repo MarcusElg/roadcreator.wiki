@@ -44,7 +44,7 @@ These options are only showed if place pillar is true:
 
 `[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
 
-`[XZ Pillar Scale]` The X/Y scale of the pillar. 1 is default.
+`[XZ Pillar Scale]` The X/Z scale of the pillar. 1 is default.
 
 ### Extra Meshes
 
