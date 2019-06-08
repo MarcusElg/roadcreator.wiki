@@ -50,11 +50,15 @@ These options are only showed if generate bridge is true:
 
 This option is only showed if generate bridge is true:
 
-`[Place Pillar]` Should a pillar be placed? Default is true
+`[Place Pillars]` Should pillars be placed? Default is true
 
-These options are only showed if place pillar is true:
+These options are only showed if place pillars is true:
 
 `[Prefab]` The pillar prefab. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
+`[Pillar Gap]` The gap between pillars. Defaults to 5.
+
+`[Placement offset]` The gap between the segments start and the first pillar. Is 5 by default.
 
 `[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
 
