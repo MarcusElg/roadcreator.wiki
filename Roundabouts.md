@@ -56,15 +56,15 @@ These options are only showed if place pillars is true:
 
 `[Prefab]` The pillar prefab. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
-`[Pillar Gap]` The gap between pillars. Defaults to 5.
+`[Gap]` The gap between pillars. Defaults to 5.
 
-`[Pillar Placement Offset]` The gap between the segments start and the first pillar. Is 5 by default.
+`[Placement Offset]` The gap between the segments start and the first pillar. Is 5 by default.
 
-`[X Pillar Scale]` The X scale of the pillar. 1 is default.
+`[X Scale]` The X scale of the pillar. 1 is default.
 
-`[Z Pillar Scale]` The Z scale of the pillar. Defaults to 1.
+`[Z Scale]` The Z scale of the pillar. Defaults to 1.
 
-`[Pillar Rotation Direction]` Determines what direction the pillar is rotated toward. Default is forward, for example, left is towards the roundabout center.
+`[Rotation Direction]` Determines what direction the pillar is rotated toward. Default is forward, for example, left is towards the roundabout center.
 
 ### Extra Meshes
 
