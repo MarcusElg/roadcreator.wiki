@@ -42,9 +42,9 @@ These options are only showed if place pillar is true:
 
 `[Prefab]` The pillar prefab. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
-`[Extra Pillar Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
+`[Extra Height]` How much highter should the pillar be than the distance between the bottom of the bridge mesh and the ground? Default is 0.2.
 
-`[XZ Pillar Scale]` The X/Z scale of the pillar. 1 is default.
+`[XZ Scale]` The X/Z scale of the pillar. 1 is default.
 
 ### Extra Meshes
 
