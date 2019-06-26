@@ -6,10 +6,6 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 `[Resolution]` This affects the amount of vertices roads will generated. Higher value will result in smoother curves but much higher performance cost when generating a road. Default value is 0,25 which gives a low poly look.
 
-`[Ignore Mouse Ray Layer]` The layer index of the Mouse Ray layer, only change this if it isn't layer 9. This must be correct or a lot of problems will occur.
-
-`[Road Layer]` The layer index of the Road layer, only change this if it isn't layer 10. This must be correct or a lot of problems will occur.
-
 `[Hide non-editable Children]` Is true by default which means that non-editable objects such as prefab lines placed prefabs and road segments meshes are hidden. As they arn't editable they just clutter the hierarchy. Disable this if you want to see all objects. Worth noting is that hiding objects is done on creation so modifying this value won't change existing road segments for example.
 
 ### Road Guidelines
