@@ -8,7 +8,7 @@
 
 4. Turn of baked global illumination if it's on.
 
-5. Add two new layers: Ignore Mouse Ray and Road. If extra layers already exist in the project then you have to update the layer values in [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings) to match the indexes of the layers created above.
+5. Add two new layers: Ignore Mouse Ray and Road. It's super important that they have exact the same names as specified as the tool otherwise won't work at all.
 
 6. Press "Create GameObject > 3D Object > Road System".
 
