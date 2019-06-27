@@ -12,6 +12,8 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 `[Stretch Texture]` Should the texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
 
+`[Resolution Multiplier]` Default value is 1. Multiplies with the global resolution, so use this if you want this specific road to be more or less detailed than the rest.
+
 ### Bridge
 
 `[Generate Bridge]` Is false by default. If true it will generate a bridge that looks like this:
