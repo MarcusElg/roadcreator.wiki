@@ -16,6 +16,8 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 `[Texture Tiling Y Multiplier]` Default value is one. What should the y repeations be multiplied with? If the value is set to 2 for example the texture will repeat twice as many times. Also affects extra meshes.
 
+`[Resolution Multiplier]` Default value is 1. Multiplies with the global resolution, so use this if you want this specific road to be more or less detailed than the rest.
+
 ### Materials
 
 `[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
