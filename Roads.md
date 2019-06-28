@@ -9,6 +9,8 @@ Roads are the whole base of this extension but most variables are changed per [s
 
 `[Create Intersections]` Should this road create intersections? Disable this when using roads to create lines and other details. Default value is true.
 
+`[Generate Collider]` True is the default value. Determines if the road should have a collider or not.
+
 ### Buttons
 
 `[Reset Road]` Removes all the roads segments and points.
