@@ -21,6 +21,12 @@ These following variables are only shown if the road's first start point is conn
 
 `[Repeations]` Determines how many rows of lane markings there should be. Has a default value of 1.
 
+`[Start Intersection Offset]` The distance between the intersection connection and the first row of lane markings. Defaults to 0.7 but changes depending on scale.
+
+This following option is only available if repeations is set to more than 1:
+
+`[Continuous Offset]` Determines the distance between each row of turn markings.
+
 These following options are only shown if lanes is more than 0:
 
 ### Buttons
