@@ -50,7 +50,9 @@ These options are only showed if place pillar is true:
 
 ### Extra Meshes
 
-These options are configured per extra mesh
+`[Outer Extra Meshes Controlled By Roads]` Defaults to false. When true, the outer extra meshes are automatically created every time you generate the roundabout, to match the connected roads. You will not be able to edit those extra meshes or add new ones. This option was added so that you don't have to manually create a lot of extra meshes and modify them to fit the connected roads.
+
+These options are configured per extra mesh:
 
 `[Index]` Determines where the extra mesh should generate. The default value of 0 will generate it between the first and second connections.
 
