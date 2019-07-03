@@ -29,7 +29,15 @@ This following option is only available if repeations is set to more than 1:
 
 `[Y Offset]` Should the object be on the ground or raised up a little bit? Increase this if you can't see the whole object or it's z-fighting. The default value of 0.02 should be fine in most cases.
 
-These following options are only shown if lanes is more than 0:
+These following options are only shown if lanes is more than 0. The next 3 variables are shown per lane marking so their will be as many options as lanes. Depending on these three options different lane marking prefabs will be chosen.
+
+`[Left]` Defaults to false. Determines if the marker should have an arrow turning to the left.
+
+`[Forward]` True is the default value. Should the lane marker have an arrow pointing forwards?
+
+`[Right]` Default is false. Should it have an arrow pointing to the right?
+
+`[Reset Lane Markers]` Resets the above variables
 
 ### Buttons
 
