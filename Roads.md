@@ -27,6 +27,8 @@ This following option is only available if repeations is set to more than 1:
 
 `[Continuous Offset]` Determines the distance between each row of turn markings.
 
+`[Y Offset]` Should the object be on the ground or raised up a little bit? Increase this if you can't see the whole object or it's z-fighting. The default value of 0.02 should be fine in most cases.
+
 These following options are only shown if lanes is more than 0:
 
 ### Buttons
