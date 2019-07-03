@@ -37,7 +37,7 @@ These following options are only shown if lanes is more than 0. The next 3 varia
 
 `[Right]` Default is false. Should it have an arrow pointing to the right?
 
-`[Reset Lane Markers]` Resets the above variables
+`[Reset Lane Markers]` Resets the above variables.
 
 ### End Lane Markings
 
@@ -65,7 +65,7 @@ These following options are only shown if lanes is more than 0. The next 3 varia
 
 `[Right]` Default is false. Should it have an arrow pointing to the right?
 
-`[Reset Lane Markers]` Resets the above variables
+`[Reset Lane Markers]` Resets the above variables.
 
 ### Buttons
 
