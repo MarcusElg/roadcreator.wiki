@@ -93,7 +93,7 @@ This following option is only showed if adapt to custom bridge is true:
 
 ### Extra Meshes
 
-These options are configured per extra mesh
+These options are configured per extra mesh:
 
 `[Left]` Determines if the extra mesh is on the left or right side of the road. Defaults to true.
 
