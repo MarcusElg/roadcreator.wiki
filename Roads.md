@@ -11,6 +11,18 @@ Roads are the whole base of this extension but most variables are changed per [s
 
 `[Generate Collider]` True is the default value. Determines if the road should have a collider or not.
 
+### Start Lane Markings
+
+These following variables are only shown if the road's first start point is connected to an intersection or roundabout:
+
+`[Lanes]` How many lanes does the road have? Set this to 0 to disable this feature. Default value is 2.
+
+`[Scale]` The scale of the lane markings, 1 is the default value.
+
+`[Repeations]` Determines how many rows of lane markings there should be. Has a default value of 1.
+
+These following options are only shown if lanes is more than 0:
+
 ### Buttons
 
 `[Reset Road]` Removes all the roads segments and points.
