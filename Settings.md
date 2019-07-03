@@ -34,6 +34,14 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 `[Default Prefab Line Prefab]` What prefab should prefab lines use by default? Defaults to Concrete Barrier.
 
+`[Reset Default Values]` Resets all the default variables to their default values.
+
+### Turn Markings
+
+All turn marking variables default to their corresponding turn marking prefab.
+
+`[Left Turn Marking]` The left turn marking prefab.
+
 ### Colours
 
 `[Point Colour]` The colour of roads and prefab lines main points. Default is red.
