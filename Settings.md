@@ -42,6 +42,20 @@ All turn marking variables default to their corresponding turn marking prefab.
 
 `[Left Turn Marking]` The left turn marking prefab.
 
+`[Forward Turn Marking]` The forward turn marking prefab.
+
+`[Right Turn Marking]` The right turn marking prefab.
+
+`[Left And Forward Turn Marking]` The left and forward turn marking prefab.
+
+`[Right And Forward Turn Marking]` The right and forward turn marking prefab.
+
+`[Left And Right Turn Marking]` The left and right turn marking prefab.
+
+`[Left, Right And Forward Turn Marking]` The left, right and forward turn marking prefab.
+
+`[Reset Turn Markings]` Resets the turn markings to their default prefabs.
+
 ### Colours
 
 `[Point Colour]` The colour of roads and prefab lines main points. Default is red.
