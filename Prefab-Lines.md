@@ -2,8 +2,6 @@
 
 Depending on what options you select all options won't be showed.
 
-`[Prefab Line To Copy]` The prefab line that it copies it values from. Middle click to assign. Default value is null.
-
 `[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
 
 `[Rotation Direction]` Determines which direction the prefabs are pointing when placed. Available options are Left, Right, Forward and Backward. Left is the default and the only one that's allowed when the bend object option is selected.
