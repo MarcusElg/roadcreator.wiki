@@ -2,8 +2,6 @@
 
 Depending on what options you select all options won't be showed.
 
-`[Point Calculation Divisions]` A higher value will place the prefabs with more accurate spacing, at the cost of performance. 100 is the default value and it's not recommended to go below that.
-
 `[Bend Objects]` Should the objects be bent alongst the curve. If true the objects will follow the curve more precisely. Cannot be used if rotate alongst curve is false. It's true by default.
 
 `[Fil Gap]` Should the gap between the objects be filled in. This will make the prefab line look like one smoothly connected mesh. Cannot be used if rotate alongst curve is false. Is true by default.
@@ -17,6 +15,8 @@ Depending on what options you select all options won't be showed.
 `[Vertex Y Modification]` Can be none, match terrain or match curve. None meens that the vertices y-positions aren't modified at all. Match terrain modifies the y-position so that it follows the terrain that's under. Match curve makes the height match the curve. Is none by default.
 
 `[Check Terrain Height]` Only shows when vertex y modification is match terrain. Determines how high up terrain should be detected. 0 meens that terrain will be checked for from the bottom of the prefab and downwards which meens that the terrain won't be detected if the prefab is in it. A higher value has the disadvantage of detecting other objects above the mesh. Increase it when you prefab line is on a steep slope. Default value is 1.
+
+`[Point Calculation Divisions]` A higher value will place the prefabs with more accurate spacing, at the cost of performance. 100 is the default value and it's not recommended to go below that.
 
 ### Prefabs
 
@@ -42,6 +42,8 @@ Depending on what options you select all options won't be showed.
 
 ### Buttons
 
-`[Reset]` Removes all points
+`[Flip Prefab Line]` Flips the prefab line, so what previously was the start is now the end. Use this if you want to continue adding points from the start of the prefab line. Note that it won't work if your last point is an control point.
+
+`[Reset Prefab Line]` Removes all points
 
 `[Place Prefabs]` Places the prefabs again. This is done automaticly so this shouldn't be used much.
