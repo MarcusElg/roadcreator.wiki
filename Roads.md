@@ -5,6 +5,8 @@ Roads are the whole base of this extension but most variables are changed per [s
 
 `[Segment Preset]` This is the preset that is applied to the first segment when created. The other segments when created will copy all thier options from the last one. Two sidewalk- and three linepresets are included but you can easly create your own. Customize a road segment and then change that as a new preset. [This is explained on the unity wiki](https://docs.unity3d.com/Manual/Presets.html).
 
+`[Segment To Copy]` If segment preset is null then this the first segment's values will be copied from this segment. Default value is null.
+
 `[Resolution Multiplier]` Default value is 1. Multiplies with the global resolution, so use this if you want this specific road to be more or less detailed than the rest.
 
 `[Create Intersections]` Should this road create intersections? Disable this when using roads to create lines and other details. Default value is true.
