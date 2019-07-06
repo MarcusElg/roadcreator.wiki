@@ -69,6 +69,8 @@ These following options are only shown if lanes is more than 0. The next 3 varia
 
 ### Buttons
 
+`[Flip Road]` Flips the road, so what previously was the start is now the end. Use this if you want to continue adding points from the start of the road. Note that it won't work if your last point is an control point.
+
 `[Reset Road]` Removes all the roads segments and points.
 
 `[Generate Road]` Regenerates the road mesh. This is done automaticly so this should rarely be useful.
