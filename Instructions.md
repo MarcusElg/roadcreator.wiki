@@ -34,6 +34,8 @@ Split segment: Left click + A
 
 Remove point: Right click + shift.
 
+Copy settings: Middle click
+
 ### Intersections:
 
 Create intersection: Move two end/start points to the same position.
