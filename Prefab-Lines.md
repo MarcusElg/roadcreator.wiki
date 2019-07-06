@@ -2,9 +2,17 @@
 
 Depending on what options you select all options won't be showed.
 
+`[Prefab Line To Copy]` The prefab line that it copies it values from. Middle click to assign.
+
+`[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
+
+`[Rotation Direction]` Determines which direction the prefabs are pointing when placed. Available options are Left, Right, Forward and Backward. Left is the default and the only one that's allowed when the bend object option is selected.
+
+`[Y Rotation Randomization]` Is only showed when fill gap is 0. Adds a randomization to prefabs rotation. Setting this to 50 for example will make the prefabs rotate between -25 and +25 degrees relative to their original position. Default is 0 which is no random rotation.
+
 `[Bend Prefabs]` Should the prefabs be bent alongst the curve. If true the objects will follow the curve more precisely. Cannot be used if rotate alongst curve is false. It's true by default.
 
-`[Fil Gap]` Should the gap between the prefabs be filled in. This will make the prefab line look like one smoothly connected mesh. Cannot be used if rotate alongst curve is false. Is true by default.
+`[Fill Gap]` Should the gap between the prefabs be filled in. This will make the prefab line look like one smoothly connected mesh. Cannot be used if rotate alongst curve is false. Is true by default.
 
 `[Spacing]` Determines how part apart the prefabs should be placed. This is automaticly calculated when choosing which prefab to place.
 
@@ -33,12 +41,6 @@ Depending on what options you select all options won't be showed.
 `[Prefab Y Scale]` The y scale of the prefab. Defaults to 1.
 
 `[Prefab Z Scale]` The z scale of the prefab. 1 the default.
-
-`[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
-
-`[Rotation Direction]` Determines which direction the prefabs are pointing when placed. Available options are Left, Right, Forward and Backward. Left is the default and the only one that's allowed when the bend object option is selected.
-
-`[Y Rotation Randomization]` Is only showed when fill gap is 0. Adds a randomization to prefabs rotation. Setting this to 50 for example will make the prefabs rotate between -25 and +25 degrees relative to their original position. Default is 0 which is no random rotation.
 
 ### Buttons
 
