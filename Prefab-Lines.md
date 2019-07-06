@@ -2,7 +2,7 @@
 
 Depending on what options you select all options won't be showed.
 
-`[Prefab Line To Copy]` The prefab line that it copies it values from. Middle click to assign.
+`[Prefab Line To Copy]` The prefab line that it copies it values from. Middle click to assign. Default value is null.
 
 `[Rotate Alongst Curve]` Should the prefab rotate so they follow the curve or should they always point towards the same direction. Is true by default.
 
