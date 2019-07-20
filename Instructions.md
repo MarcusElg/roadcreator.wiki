@@ -22,6 +22,10 @@
 
 ## Controls:
 
+### Roads
+
+Split segment: Left click + A
+
 ### Roads And Prefab Lines:
 
 Place point: Left click + shift.
@@ -29,8 +33,6 @@ Place point: Left click + shift.
 Move point: Left click + mouse drag.
 
 Move point up and down: Left click + plus key or left click + minus key.
-
-Split segment: Left click + A
 
 Remove point: Right click + shift.
 
