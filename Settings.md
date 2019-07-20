@@ -18,6 +18,8 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 ### Defaults
 
+`[Default Lanes]` The default amount of lanes that a road has. Is used by lane markings so set it to 0 to have them disabled by default. Default value is 2.
+
 `[Default Base Material]` The default base material used by road segments, extra meshes and intersections. Is Asphalt by default.
 
 `[Default Road Overlay Material]` Default road overlay material, defaults to 2L Road.
