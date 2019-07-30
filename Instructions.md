@@ -8,7 +8,7 @@
 
 4. Turn of baked global illumination if it's on.
 
-5. Add two new layers: Ignore Mouse Ray and Road. It's super important that they have exact the same names as specified as the tool otherwise won't work at all.
+5. Add four new layers: Ignore Mouse Ray, Road, Intersection and Prefab Line. It's super important that they have exact the same names as specified as the tool otherwise won't work at all.
 
 6. Press "Create GameObject > 3D Object > Road System".
 
