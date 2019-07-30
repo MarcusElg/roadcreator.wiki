@@ -19,6 +19,8 @@ These following variables are only shown if the road's first start point is conn
 
 `[Lanes]` How many lanes does the road have? Set this to 0 to disable this feature. Default value is 2.
 
+The following options are only showed if lanes is more than 0:
+
 `[Scale]` The scale of the lane markings, 1 is the default value.
 
 `[Repeations]` Determines how many rows of lane markings there should be. Has a default value of 1.
@@ -46,6 +48,8 @@ These following options are only shown if lanes is more than 0. The next 3 varia
 These following variables are only shown if the road's last end point is connected to an intersection or roundabout:
 
 `[Lanes]` How many lanes does the road have? Set this to 0 to disable this feature. Default value is 2.
+
+The following options are only showed if lanes is more than 0:
 
 `[Scale]` The scale of the lane markings, 1 is the default value.
 
