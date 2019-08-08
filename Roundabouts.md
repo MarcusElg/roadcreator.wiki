@@ -88,6 +88,8 @@ The following two options are only shown if index is set to 0:
 
 `[End Width]` The end width of the extra mesh. Default value is 1.
 
+`[Flipped]` Defaults to false. Should the extra mesh's uvs be flipped? Setting this to true will make the texture's right side be on the outer edge.
+
 The following option is only shown if index isn't 0:
 
 `[Width]` The width of the extra mesh. Default value is 1.
