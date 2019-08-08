@@ -42,7 +42,9 @@ Copy settings: Middle click
 
 Create intersection: Move two end/start points to the same position.
 
-Add road to intersection: Move start/end point onto intersection mesh.
+Connect road to intersection: Move start/end point onto intersection mesh.
+
+Connect road to intersection while keeping previous position: Move start/end point onto intersection mesh while holding down P.
 
 Remove intersection: Move point outside the intersection mesh.
 
