@@ -24,7 +24,7 @@
 
 ### Roads
 
-Split segment: Left click + A
+Insert segment: Left click + A
 
 ### Roads And Prefab Lines:
 
