@@ -26,6 +26,8 @@
 
 Insert segment: Left click + A
 
+Divide road: Left click + D (Not on control points or the road's first/last point)
+
 ### Roads And Prefab Lines:
 
 Place point: Left click + shift.
