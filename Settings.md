@@ -28,6 +28,8 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 `[Default Intersection Overlay Material]` Default intersection overlay material, default is Asphalt Intersection.
 
+`[Default Roundabout Connection Sections Material]` Renders above the connection parts of the roundabout, this is what makes the center line go round the whole roundabout and not just between connections. Defaults to 2L Roundabout.
+
 `[Default Simple Bridge Materials]` A array of materials used by road segments simple bridge mesh. Is Concrete by default.
 
 `[Default Pillar Prefab]` Default pillar prefab used by both road segments and intersections. Is Oval Bridge Pillar by default.
