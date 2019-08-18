@@ -14,6 +14,8 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 `[Stretch Connection Texture]` Should the connection texture be stretched or repeated? Is false by default which gives the best result for the asphalt intersection. Enable this when for example using the grid intersection texture.
 
+`[Texture Scale]` Has a default value of 1. The x-scale of the texture, change this so that it fits the thickness of the roads' lines.
+
 `[Texture Tiling Y Multiplier]` Default value is one. What should the y repeations be multiplied with? If the value is set to 2 for example the texture will repeat twice as many times. Also affects extra meshes.
 
 `[Resolution Multiplier]` Default value is 1. Multiplies with the global resolution, so use this if you want this specific road to be more or less detailed than the rest.
