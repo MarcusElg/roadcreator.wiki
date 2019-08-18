@@ -30,6 +30,8 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 `[Connection Overlay Material]` Renders above the base connection material. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
 
+`[Connection Section Material]` Renders above the connection parts of the roundabout, this is what makes the center line go round the whole roundabout and not just between connections. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
+
 ### Bridge
 
 `[Generate Bridge]` Is false by default. If true it will generate a bridge that looks like this:
