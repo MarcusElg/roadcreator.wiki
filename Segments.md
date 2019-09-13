@@ -21,15 +21,15 @@ The following option will only be shown if generate simple bridge and generate c
 
 ### Y Offsets
 
-The following options are only showed if terrain option is set to ignore:
+Like road width the values are interpolated between the start and end values. The following options are only showed if terrain option is set to ignore:
 
 `[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
 
-`[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
+`[Left End Y Offset]` Default is 0. The determines how much the left side of the end of the road should be offseted in the y axis.
 
-`[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
+`[Right Start Y Offset]` Default is 0. The determines how much the right side of the start of the road should be offseted in the y axis.
 
-`[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
+`[Right End Y Offset]` Default is 0. The determines how much the right side of the end of the road should be offseted in the y axis.
 
 ### Bridge
 
