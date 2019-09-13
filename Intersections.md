@@ -78,6 +78,8 @@ These options are configured per extra mesh:
 
 ### Buttons
 
+`[Add Main Road]` Adds a main raid to the intersection.
+
 `[Add Extra Mesh]` Adds another extra mesh to the intersection.
 
 `[Reset Curve Points]` Resets the position of the intersection's curve points.
