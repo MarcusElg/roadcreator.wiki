@@ -20,6 +20,8 @@ Roundabouts are generated procedurally similarly to intersections. For documenta
 
 `[Resolution Multiplier]` Default value is 1. Multiplies with the global resolution, so use this if you want this specific road to be more or less detailed than the rest.
 
+`[Reset Curve Points On Update]` True is the default value. Determines if the curve positions should be placed automatically or manually.
+
 ### Materials
 
 `[Base Material]` The base material used. Use one of the included materials or create your own. Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults).
