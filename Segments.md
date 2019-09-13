@@ -19,6 +19,18 @@ The following option will only be shown if generate simple bridge and generate c
 
 `[Terrain Option]` This determines how the segment should treat terrain. The avaliable options are ignore, adapt and deform. Ignore simply ignores the terrain, use this for bridges. Adapt is the default value makes the road go over the terrain. As the road never will tilt on the x-axis uneven terrain may create gaps. Deform will deform the terrain under if it's a Unity terrain but this isn't yet implemented so at the moment it's the same as ignore.
 
+### Y Offsets
+
+The following options are only showed if terrain option is set to ignore:
+
+`[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
+
+`[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
+
+`[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
+
+`[Left Start Y Offset]` Default is 0. The determines how much the left side of the start of the road should be offseted in the y axis.
+
 ### Bridge
 
 `[Extra Width]` How much wider should the bridge base be than the road? Default is 0.2
