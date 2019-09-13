@@ -28,6 +28,8 @@ The settings that all road-related objects use. You can find it in "Project Sett
 
 `[Default Intersection Overlay Material]` Default intersection overlay material, default is Asphalt Intersection.
 
+`[Default Intersection Main Road Material]` Defaults to 2L 2 Sides Main Road. The default material that intersections use for main roads.
+
 `[Default Roundabout Connection Sections Material]` Renders above the connection parts of the roundabout, this is what makes the center line go round the whole roundabout and not just between connections. Defaults to 2L Roundabout.
 
 `[Default Simple Bridge Materials]` A array of materials used by road segments simple bridge mesh. Is Concrete by default.
