@@ -16,6 +16,16 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 `[Resolution Multiplier]` Default value is 1. Multiplies with the global resolution, so use this if you want this specific road to be more or less detailed than the rest.
 
+`[Reset Curve Points On Update]` True is the default value. Determines if the curve positions should be placed automatically or manually.
+
+### Main Roads
+
+The following options are configured per main road:
+
+`[Start Index]` The index of the road connection where the main road should start.
+
+`[End Index]` The index of the road connection where the main road should end.
+
 ### Bridge
 
 `[Generate Bridge]` Is false by default. If true it will generate a bridge that looks like this:
