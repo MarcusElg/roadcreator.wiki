@@ -19,7 +19,7 @@ Intersections are generated automaticly when connecting two roads end/start poin
 `[Reset Curve Points On Update]` True is the default value. Determines if the curve positions should be placed automatically or manually.
 
 ### Main Roads
-
+![](https://i.imgur.com/fBOqRCq.png)
 The following options are configured per main road:
 
 `[Start Index]` The index of the road connection where the main road should start. 0 is the default value.
