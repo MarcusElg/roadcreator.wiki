@@ -28,6 +28,10 @@ The following options are configured per main road:
 
 `[Material]` Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults). Determines what material the main road should use.
 
+`[Flip Texture]` Default value is false. If true then the main road material will be flipped.
+
+`[Remove Main Road]` Removes the main road.
+
 ### Bridge
 
 `[Generate Bridge]` Is false by default. If true it will generate a bridge that looks like this:
