@@ -22,9 +22,11 @@ Intersections are generated automaticly when connecting two roads end/start poin
 
 The following options are configured per main road:
 
-`[Start Index]` The index of the road connection where the main road should start.
+`[Start Index]` The index of the road connection where the main road should start. 0 is the default value.
 
-`[End Index]` The index of the road connection where the main road should end.
+`[End Index]` The index of the road connection where the main road should end. Default is 1.
+
+`[Material]` Default is controlled by [Settings](https://github.com/MCrafterzz/roadcreator/wiki/Settings#defaults). Determines what material the main road should use.
 
 ### Bridge
 
